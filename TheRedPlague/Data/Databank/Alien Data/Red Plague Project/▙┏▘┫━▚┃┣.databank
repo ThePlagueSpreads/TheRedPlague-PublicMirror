@@ -1,4 +1,5 @@
-▞ ▛ [you/me/us] truly are [dedicated/committed/destined] to ┣▝ ▞ ┛ path, remember ┣▝▖┣ [we/Alterra/they] knew ┻▝ ▖┣ they would find down [here/underground/there]. ┣▝ ▚ ┅ [knew/understood/believed] it was something [beautiful/terrible/awful].
+▞ ▛ [you/me/us] truly are [dedicated/committed/destined] to ┣▝ ▞ ┛ path, remember ┣▝▖┣ [we/Alterra/they] knew ┻▝ ▖┣
+they would find down [here/underground/there]. ┣▝ ▚ ┅ [knew/understood/believed] it was something [beautiful/terrible/awful].
 
 
 
@@ -93,3 +94,25 @@ METADATA:
 Origin: Radio communication on 4546B
 Translation confidence: LOW (0.14)
 Administator comments: "Valuable data. This researcher knows what they're doing."
+
+[UPDATE]
+EventTrigger: 333 (RepeatedFileAccess)
+Data: {
+          [desc: "This file has been accessed by an external source many times, indicating this PDA may have been compromised.
+          The owner of this PDA is bound by contract and has insufficient clearance to disclose such information. Therefore,
+          administrative action has become a necessity."],
+          [dataBreachPoint: "world-wide web (YouTube)"],
+          [notes: "Alternatively, a promotion for Ryley Robinson would serve as a simple solution to this simple problem.
+          None of us would like to set foot out there ourselves, let's be real, but he doesn’t know any better.
+          I’m not relying on power-hungry AI systems to research something so valuable and fragile."],
+          [notesAuthor: "Project Administrator (name redacted)"]
+      }
+
+If you are reading this, close this document immediately. You are not legally permitted to view, redistribute, access,
+modify, or otherwise interact with the above text. This document is a direct mirror of a personal document on an off-planet
+device. The PDA is malfunctioning and data in this file cannot be purged, only appended, due to a corrupted instruction
+set on the local operating system. If you have read this file, please surrender yourself to the trans-gov.
+
+[WRITING DISABLED; FILE MARKED AS READ-ONLY]
+
+[-----------------------------------------------------------------------------------------------------------]
