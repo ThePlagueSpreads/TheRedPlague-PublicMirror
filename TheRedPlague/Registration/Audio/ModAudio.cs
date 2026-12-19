@@ -390,9 +390,9 @@ public static class ModAudio
 
         // MUSIC!
 
-        RegisterMusic("RedPlagueThemeMusic", "the plague spreads", 10, true);
+        RegisterMusic("RedPlagueThemeMusic", "the plague spreads");
         RegisterMusic("VoidIslandMusic", "voidislandcave");
-        RegisterMusic("IslandElevator", "into the sky", 0, true);
+        RegisterMusic("IslandElevator", "into the sky", 0);
         RegisterMusic("SkyIslandMusic", "skyisland");
         RegisterMusic("MazeBaseSoundtrack", new[] { "InTheHallsOfTheInsane", "theplagueisalie" }, 3f);
         RegisterMusic("FleshCaveSoundtrack",

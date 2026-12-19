@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace TheRedPlague.Content.Creatures.Blisterback;
 
-public class InfestedReefback : CreatureAsset
+public sealed class InfestedReefback : CreatureAsset
 {
     public InfestedReefback(PrefabInfo prefabInfo) : base(prefabInfo)
     {
@@ -113,7 +113,7 @@ public class InfestedReefback : CreatureAsset
 
     protected override void ApplyMaterials(GameObject prefab)
     {
-        MaterialUtils.ApplySNShaders(prefab, 5f, 1f, 0.05f,
+        MaterialUtils.ApplySNShaders(prefab, 7, 1f, 0.05f,
             new FresnelModifier(0f));
     }
 }

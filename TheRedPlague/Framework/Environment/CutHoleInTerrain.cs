@@ -7,7 +7,7 @@ namespace TheRedPlague.Framework.Environment;
 public class CutHoleInTerrain : MonoBehaviour
 {
     public float holeRadius;
-    public bool debugMode = true;
+    public float holeColliderRadius;
     
     public bool disableRenderers;
     public bool disableColliders;
@@ -31,6 +31,7 @@ public class CutHoleInTerrain : MonoBehaviour
         if (!isActiveAndEnabled) return;
         
         var disableRadiusSqr = holeRadius * holeRadius;
+        var disableColliderRadiusSqr = holeColliderRadius * holeColliderRadius;
         var levels = LargeWorld.main.streamer.streamerV2.clipmapStreamer.levels;
 
         foreach (var level in levels)
@@ -40,8 +41,6 @@ public class CutHoleInTerrain : MonoBehaviour
                 if (cell.chunk == null) continue;
 
                 IVoxelandChunk2 voxelandChunk = cell.chunk;
-                
-                if (!debugMode && _handledChunks.Contains(voxelandChunk)) continue;
             
                 if (disableRenderers)
                 {
@@ -54,7 +53,7 @@ public class CutHoleInTerrain : MonoBehaviour
 
                 if (disableColliders && voxelandChunk.collision != null)
                 {
-                    HandleLayerObject(voxelandChunk.collision.gameObject, disableRadiusSqr);
+                    HandleColliderObject(voxelandChunk.collision, disableColliderRadiusSqr);
                 }
         
                 if (disableGrass)
@@ -65,9 +64,6 @@ public class CutHoleInTerrain : MonoBehaviour
                         HandleLayerObject(layer.gameObject, disableRadiusSqr);
                     }   
                 }
-                
-                if (!debugMode)
-                    _handledChunks.Add(voxelandChunk);
             }
         }
     }
@@ -84,6 +80,18 @@ public class CutHoleInTerrain : MonoBehaviour
         {
             layer.SetActive(false);
             _disabledLayers.Add(layer);
+        }
+    }
+    
+    private void HandleColliderObject(Collider terrainCollider, float radiusSqr) 
+    {
+        Vector3 closestPointOnBounds = terrainCollider.bounds.ClosestPoint(GetHoleCenterPosition());
+        bool isInsideHole = Vector3.SqrMagnitude(closestPointOnBounds - GetHoleCenterPosition()) <= radiusSqr;
+
+        if (isInsideHole)
+        {
+            terrainCollider.gameObject.SetActive(false);
+            _disabledLayers.Add(terrainCollider.gameObject);
         }
     }
 

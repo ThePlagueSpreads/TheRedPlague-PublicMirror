@@ -48,7 +48,7 @@ public static class MysteriousRemains
             renderer.materials = materials;
         }
 
-        obj.AddComponent<DestroyWhenAtOrigin>();
+        obj.AddComponent<DestroyWhenNearLocation>();
         prefab.Set(obj);
     }
 }

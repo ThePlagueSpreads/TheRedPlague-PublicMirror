@@ -199,7 +199,8 @@ public class PlagueDamageUI : MonoBehaviour, IScheduledUpdateBehaviour
         else
         {
             image.enabled = true;
-            image.sprite = _droopProgressSprites[frame];
+            var clampedFrame = Mathf.Clamp(frame, 0, _droopProgressSprites.Length - 1);
+            image.sprite = _droopProgressSprites[clampedFrame];
         }
     }
 

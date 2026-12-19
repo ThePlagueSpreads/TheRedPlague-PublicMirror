@@ -8,7 +8,7 @@ using UWE;
 
 namespace TheRedPlague.Content.Creatures.Blisterback;
 
-public class BlisterbackResourceSpawns : MonoBehaviour
+public sealed class BlisterbackResourceSpawns : MonoBehaviour
 {
     private const float ZAxisNoiseOffset = 30;
     private readonly Color _barnacleGlowColor = new(10f, 0, 0.7f);
@@ -21,7 +21,7 @@ public class BlisterbackResourceSpawns : MonoBehaviour
     public float minNoiseValueToSpawn = 0.32f;
 
     private static SaveData _saveData;
-
+    
     internal static void RegisterSaveData()
     {
         _saveData = SaveDataHandler.RegisterSaveDataCache<SaveData>();
@@ -70,30 +70,60 @@ public class BlisterbackResourceSpawns : MonoBehaviour
     };
 
     private GameObject[] _prefabs;
-
-    private IEnumerator Start()
+    
+    private void Start()
     {
+        CoroutineHost.StartCoroutine(DeferredStart());
+    }
+
+    // Must be deferred by the CoroutineHost because coroutines can get cut off when the object becomes inactive
+    // typically only happens when an object unloads then reloads
+    private IEnumerator DeferredStart()
+    {
+        // wait a frame because the unique ID may not be fully deserialized yet
+        yield return null;
+        if (gameObject == null) yield break; // Avoid exceptions for when/if the blisterback disappears within a frame
+        
         if (_saveData != null)
         {
             if (_saveData.spawnedReefbacks == null)
             {
-                _saveData.spawnedReefbacks = new HashSet<string>();
+                _saveData.spawnedReefbacks = new HashSet<string>(System.StringComparer.Ordinal);
             }
             else if (_saveData.spawnedReefbacks.Contains(GetId()))
             {
-                FixExistingPlants();
+                yield return FixExistingPlantsCoroutine();
                 yield break;
             }
             _saveData.spawnedReefbacks.Add(GetId());
         }
-        
         yield return SpawnCoroutine();
     }
 
-    private void FixExistingPlants()
+    private IEnumerator FixExistingPlantsCoroutine()
     {
-        foreach (Transform child in spawnPointsParent)
+        FixExistingPlants(0);
+        int lastChildCount = spawnPointsParent.childCount;
+        
+        // Repeat until new child objects finish deserializing
+        // Why deserialization can continue after Start() is beyond me
+        yield return new WaitForSeconds(0.2f);
+        if (gameObject == null) yield break; // we check this multiple times because somebody else is the coroutine host
+        while (spawnPointsParent.childCount != lastChildCount)
         {
+            if (gameObject == null) yield break;
+            FixExistingPlants(lastChildCount - 1);
+            lastChildCount = spawnPointsParent.childCount;
+            yield return new WaitForSeconds(0.2f);
+            if (gameObject == null) yield break;
+        }
+    }
+
+    private void FixExistingPlants(int startIndex)
+    {
+        for (int i = startIndex; i < spawnPointsParent.childCount; i++)
+        {
+            var child = spawnPointsParent.GetChild(i);
             SetUpPlant(child.gameObject);
         }
     }
@@ -165,7 +195,7 @@ public class BlisterbackResourceSpawns : MonoBehaviour
         {
             foreach (var renderer in sa.renderers)
             {
-                if (renderer.gameObject.name == "Crystal")
+                if (string.Equals(renderer.gameObject.name, "Crystal", System.StringComparison.OrdinalIgnoreCase))
                     continue;
                 var material = renderer.material;
                 if (material.HasProperty(ShaderPropertyID._GlowColor))
@@ -213,7 +243,7 @@ public class BlisterbackResourceSpawns : MonoBehaviour
     }
 
     [FileName("BlisterbackResourceSpawns")]
-    private class SaveData : SaveDataCache
+    private sealed class SaveData : SaveDataCache
     {
         public HashSet<string> spawnedReefbacks;
     }

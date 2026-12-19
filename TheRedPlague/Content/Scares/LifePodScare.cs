@@ -8,7 +8,7 @@ using Random = UnityEngine.Random;
 
 namespace TheRedPlague.Content.Scares;
 
-public class LifePodScare : MonoBehaviour, IScheduledUpdateBehaviour
+public sealed class LifePodScare : MonoBehaviour, IScheduledUpdateBehaviour
 {
     public float hatchHeight = 4;
     public float killWaitDuration = 2.9f;
@@ -18,8 +18,8 @@ public class LifePodScare : MonoBehaviour, IScheduledUpdateBehaviour
     public int maxSightingsPerSave = 8;
     public float knockPercent = 0.4f;
 
-    public float minInterval = 2.5f * 60;
-    public float maxInterval = 4f * 60;
+    public float minInterval = 4f * 60;
+    public float maxInterval = 8f * 60;
 
     private float _timerUntilNextScare = -1f;
 
@@ -196,6 +196,8 @@ public class LifePodScare : MonoBehaviour, IScheduledUpdateBehaviour
     private bool IsDisabled()
     {
         if (WaitScreen.IsWaiting)
+            return true;
+        if (uGUI.isIntro)
             return true;
         if (CommonSaveCache.Data.LifepodScareCount > maxSightingsPerSave)
             return true;

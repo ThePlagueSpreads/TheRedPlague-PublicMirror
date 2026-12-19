@@ -18,13 +18,13 @@ using UnityEngine;
 namespace TheRedPlague;
 
 [BepInPlugin(PluginInfo.PLUGIN_GUID, PluginInfo.PLUGIN_NAME, PluginInfo.PLUGIN_VERSION)]
-[BepInDependency("com.snmodding.nautilus", "1.0.0.50")]
-[BepInDependency("com.lee23.ecclibrary", "2.2.3")]
+[BepInDependency("com.snmodding.nautilus", "1.0.0.57")]
+[BepInDependency("com.lee23.ecclibrary", "2.2.5")]
 [BepInDependency("WorldHeightLib", BepInDependency.DependencyFlags.SoftDependency)]
-[BepInDependency("Esper89.TerrainPatcher", "1.2.4")]
+[BepInDependency("Esper89.TerrainPatcher", "1.3.1")]
 [BepInDependency("com.aci.thesilence", BepInDependency.DependencyFlags.SoftDependency)]
 [BepInDependency("com.lee23.bloopandblaza", BepInDependency.DependencyFlags.SoftDependency)]
-[BepInDependency("com.lee23.kalliesproppack", "1.3.5")]
+[BepInDependency("com.lee23.kalliesproppack", "1.3.17")]
 public class Plugin : BaseUnityPlugin
 {
     public new static ManualLogSource Logger { get; private set; }

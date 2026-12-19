@@ -94,7 +94,7 @@ public static class BiomeRegistration
         mazeBiomePrefab.Register();
         
         var fleshCaveEntranceBiomeSettings = BiomeUtils.CreateBiomeSettings(new Vector3(16, 13, 13), 1f,
-            new Color(0.441f, 0.1f, 0.1f), 0.2f, new Color(1, 0f, 0f), 0.007f, 20f, 0f, 0f, 36.1f);
+            new Color(0.441f, 0.1f, 0.1f), 0.1f, new Color(1, 0f, 0.4f), 0.0065f, 40f, 0f, 0f, 36.1f);
         BiomeHandler.RegisterBiome("fleshcave_upper", fleshCaveEntranceBiomeSettings,
             new BiomeHandler.SkyReference(PlagueCaveSky.gameObject));
         var fleshCaveEntrancePrefab = new CustomPrefab(PrefabInfo.WithTechType("FleshCaveUpperVolume"));
@@ -104,7 +104,7 @@ public static class BiomeRegistration
         fleshCaveEntrancePrefab.Register();
 
         var fleshCaveChamberBiomeSettings = BiomeUtils.CreateBiomeSettings(new Vector3(16, 13, 13), 1f,
-            new Color(0.441f, 0.1f, 0.1f), 0.2f, new Color(1, 0f, 0f), 0.007f, 20f, 0f, 0f, 36.1f);
+            new Color(0.441f, 0.1f, 0.1f), 0.1f, new Color(1, 0f, 0.4f), 0.0065f, 40f, 0f, 0f, 36.1f);
         BiomeHandler.RegisterBiome("fleshcave_chamber", fleshCaveChamberBiomeSettings,
             new BiomeHandler.SkyReference(PlagueCaveSky.gameObject));
         var fleshCaveChamberPrefab = new CustomPrefab(PrefabInfo.WithTechType("FleshCaveChamberVolume"));

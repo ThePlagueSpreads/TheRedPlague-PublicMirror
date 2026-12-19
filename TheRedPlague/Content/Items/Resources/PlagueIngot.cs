@@ -20,7 +20,7 @@ public static class PlagueIngot
     private static void Register()
     {
         var ingredientPrefab = new CustomPrefab(PrefabInfo.WithTechType("PlagueResourceIngredient"));
-        ingredientPrefab.SetGameObject(TrpPrefabUtils.CreateLootCubePrefab(ingredientPrefab.Info));
+        ingredientPrefab.SetGameObject(() => TrpPrefabUtils.CreateLootCubePrefab(ingredientPrefab.Info));
         ingredientPrefab.Register();
         
         var prefab = new CustomPrefab(Info);

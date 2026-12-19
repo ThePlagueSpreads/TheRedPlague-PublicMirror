@@ -1,10 +1,13 @@
-﻿using Nautilus.Assets;
+﻿using System;
+using Nautilus.Assets;
 using Nautilus.Assets.PrefabTemplates;
 using TheRedPlague.Framework.Behaviour.Fixes;
+using TheRedPlague.Framework.Migration;
 using UnityEngine;
 
 namespace TheRedPlague.Content.Act1.FloatingIsland;
 
+[Obsolete("This prefab was made obsolete in Act 3. The old instance will be automatically deleted (by ID).")]
 [PrefabClass]
 public static class InfectionIslandControlRoom
 {
@@ -27,13 +30,14 @@ public static class InfectionIslandControlRoom
             }
 
             var modelParent = go.transform.Find("Precursor_Gun_ControlRoom");
-            var modelIndicesToDisable = new int[] { 66, 67, 69, 70, 78, 100, 110, 111, 112, 113 };
+            var modelIndicesToDisable = new[] { 66, 67, 69, 70, 78, 100, 110, 111, 112, 113 };
             foreach (var index in modelIndicesToDisable)
             {
                 modelParent.GetChild(index).gameObject.SetActive(false);
             }
 
             go.AddComponent<StupidAssInfectionControlRoomFix>();
+            go.AddComponent<DestroyIfIdMatches>().ids = ["0cd6763e-59f6-49bd-ae15-3b99856e5572"];
         };
         infectionControlRoomPrefab.SetGameObject(infectionControlRoomTemplate);
         infectionControlRoomPrefab.Register();

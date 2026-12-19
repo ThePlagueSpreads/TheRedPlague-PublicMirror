@@ -4,7 +4,7 @@ using UnityEngine;
 
 namespace TheRedPlague.Content.PlayerInfection;
 
-public class PlayerInfectionDamageVisualization : MonoBehaviour
+public sealed class PlayerInfectionDamageVisualization : MonoBehaviour
 {
     private Renderer[] _renderers;
     private List<Material> _materials;
@@ -37,13 +37,14 @@ public class PlayerInfectionDamageVisualization : MonoBehaviour
             if (renderer != null)
             {
                 _materials.AddRange(renderer.materials);
+                renderer.motionVectorGenerationMode = MotionVectorGenerationMode.ForceNoMotion;
             }
         }
 
         foreach (var material in _materials)
         {
             if (material == null) continue;
-            material.SetFloat(InfectionHeightStrengthParameter, 0.02f);
+            material.SetFloat(InfectionHeightStrengthParameter, 0f);
             material.EnableKeyword("UWE_INFECTION");
             material.SetTexture(ShaderPropertyID._InfectionAlbedomap, EssentialAssets.ZombieInfectionTexture);
             material.SetVector(ShaderPropertyID._ModelScale, Vector4.one);

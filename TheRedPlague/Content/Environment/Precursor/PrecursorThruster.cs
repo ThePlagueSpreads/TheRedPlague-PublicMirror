@@ -9,18 +9,35 @@ namespace TheRedPlague.Content.Environment.Precursor;
 [PrefabClass]
 public static class PrecursorThruster
 {
-    public static PrefabInfo Info { get; } = PrefabInfo.WithTechType("PrecursorThruster")
+    private static PrefabInfo Info { get; } = PrefabInfo.WithTechType("PrecursorThruster")
+        .WithFolderPath(TrpPrefabFolders.Precursor);
+
+    private static PrefabInfo UnloadableInfo { get; } = PrefabInfo.WithTechType("PrecursorThrusterUnloadable")
         .WithFolderPath(TrpPrefabFolders.Precursor);
 
     [PrefabRegistration]
     private static void Register()
     {
-        var customPrefab = new CustomPrefab(Info);
-        customPrefab.SetGameObject(GetPrefab);
-        customPrefab.Register();
+        var globalVariant = new CustomPrefab(Info);
+        globalVariant.SetGameObject(GetGlobalPrefab);
+        globalVariant.Register();
+        
+        var unloadableVariant = new CustomPrefab(UnloadableInfo);
+        unloadableVariant.SetGameObject(GetUnloadablePrefab);
+        unloadableVariant.Register();
     }
 
-    private static IEnumerator GetPrefab(IOut<GameObject> prefab)
+    private static IEnumerator GetGlobalPrefab(IOut<GameObject> prefab)
+    {
+        yield return GetPrefab(prefab, LargeWorldEntity.CellLevel.Global);
+    }
+    
+    private static IEnumerator GetUnloadablePrefab(IOut<GameObject> prefab)
+    {
+        yield return GetPrefab(prefab, LargeWorldEntity.CellLevel.VeryFar);
+    }
+
+    private static IEnumerator GetPrefab(IOut<GameObject> prefab, LargeWorldEntity.CellLevel cellLevel)
     {
         var request = PrefabDatabase.GetPrefabAsync("e8143977-448e-4202-b780-83485fa5f31a");
         yield return request;
@@ -33,7 +50,7 @@ public static class PrecursorThruster
             .Find("Precursor_Prison_Interior_Antechamber/anim_PrecPillar_root/anim_precPillarUpper_root")
             .gameObject);
 
-        PrefabUtils.AddBasicComponents(obj, Info.ClassID, Info.TechType, LargeWorldEntity.CellLevel.Global);
+        PrefabUtils.AddBasicComponents(obj, Info.ClassID, Info.TechType, cellLevel);
 
         obj
             .gameObject.GetComponentInChildren<Renderer>(true).materials[1]

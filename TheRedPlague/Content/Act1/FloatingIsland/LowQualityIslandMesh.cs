@@ -2,7 +2,7 @@
 
 namespace TheRedPlague.Content.Act1.FloatingIsland;
 
-public class LowQualityIslandMesh : MonoBehaviour
+public sealed class LowQualityIslandMesh : MonoBehaviour
 {
     public float renderDistance = 220;
     

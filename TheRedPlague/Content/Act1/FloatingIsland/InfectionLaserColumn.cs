@@ -1,12 +1,14 @@
-﻿using Nautilus.Assets;
-using Nautilus.Assets.Gadgets;
+﻿using System;
+using Nautilus.Assets;
 using Nautilus.Assets.PrefabTemplates;
 using TheRedPlague.Content.Infection;
+using TheRedPlague.Framework.Behaviour.Deletion;
 using UnityEngine;
 
 namespace TheRedPlague.Content.Act1.FloatingIsland;
 
 [PrefabClass]
+[Obsolete("This prefab was removed in Act 3. Instances within 5 meters of the old spawn location will be removed.")]
 public static class InfectionLaserColumn
 {
     [PrefabRegistration]
@@ -37,10 +39,12 @@ public static class InfectionLaserColumn
             materials[1].color = Color.red;
             renderer.materials = materials;
             go.AddComponent<InfectAnything>();
+            
+            var destroy = go.AddComponent<DestroyWhenNearLocation>();
+            destroy.maxSqrDistance = 5 * 5;
+            destroy.location = new Vector3(-59.640f, 301.000f, -24.840f);
         };
         infectionLaserColumnPrefab.SetGameObject(infectionLaserColumnTemplate);
-        infectionLaserColumnPrefab.SetSpawns(new SpawnLocation(new Vector3(-59.640f, 301.000f, -24.840f),
-            Vector3.up * 343, Vector3.one * 0.7f));
         infectionLaserColumnPrefab.Register();
     }
 }

@@ -582,16 +582,12 @@ public static class CassyHome
         StripComponents(child62);
 
         PrefabUtils.AddBasicComponents(obj, Info.ClassID, Info.TechType, LargeWorldEntity.CellLevel.VeryFar);
-
-        var infect = obj.AddComponent<InfectAnything>();
-        infect.infectionAmount = 1;
-        infect.infectionHeightStrength = 0;
         
         prefab.Set(obj);
     }
 
     private static void StripComponents(GameObject obj)
     {
-        AbandonedBaseUtils.StripComponents(obj, new Color(2, 0.1f, 0.1f), false);
+        AbandonedBaseUtils.StripComponents(obj, new Color(0.1f, 0f, 0f), false);
     }
 }

@@ -3,12 +3,12 @@ using UnityEngine;
 
 namespace TheRedPlague.Content.Act2.FleshCave;
 
-public class FleshCaveSounds : MonoBehaviour, IScheduledUpdateBehaviour
+public sealed class FleshCaveSounds : MonoBehaviour, IScheduledUpdateBehaviour
 {
     public int scheduledUpdateIndex { get; set; }
 
-    public float minInterval = 17;
-    public float maxInterval = 28;
+    public float minInterval = 35;
+    public float maxInterval = 50;
 
     public float minDistance = 27;
     public float maxDistance = 38;
@@ -55,6 +55,6 @@ public class FleshCaveSounds : MonoBehaviour, IScheduledUpdateBehaviour
         if (Player.main == null)
             return false;
         var biomeString = Player.main.GetBiomeString();
-        return biomeString.StartsWith("fleshcave");
+        return biomeString.StartsWith("fleshcave", System.StringComparison.OrdinalIgnoreCase);
     }
 }

@@ -94,6 +94,7 @@ public static class InfectedClones
             var infect = go.AddComponent<InfectAnything>();
             infect.infectionScale = Vector3.one * 2;
             infect.infectionAmount = 1;
+            infect.infectionHeightStrength = 0;
             if (Math.Abs(scale - 1f) > 0.001f)
             {
                 var scaler = new GameObject("Scaler").transform;

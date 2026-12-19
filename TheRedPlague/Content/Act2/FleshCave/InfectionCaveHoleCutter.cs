@@ -33,6 +33,7 @@ public static class InfectionCaveHoleCutter
         PrefabUtils.AddBasicComponents(gameObject, Info.ClassID, Info.TechType, LargeWorldEntity.CellLevel.Far);
         var holeCutter = gameObject.AddComponent<CutHoleInTerrain>();
         holeCutter.holeRadius = 35;
+        holeCutter.holeColliderRadius = 21;
         holeCutter.disableRenderers = true;
         holeCutter.disableColliders = true;
         holeCutter.disableGrass = true;

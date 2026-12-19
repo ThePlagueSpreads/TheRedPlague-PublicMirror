@@ -2,7 +2,7 @@
 
 namespace TheRedPlague.Content.Act1.FloatingIsland;
 
-public class PlayIslandMusic : MonoBehaviour
+public sealed class PlayIslandMusic : MonoBehaviour
 {
     public FMOD_CustomLoopingEmitter emitter;
 

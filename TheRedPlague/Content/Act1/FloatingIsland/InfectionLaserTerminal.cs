@@ -1,11 +1,15 @@
-﻿using Nautilus.Assets;
+﻿using System;
+using Nautilus.Assets;
 using Nautilus.Assets.Gadgets;
 using Nautilus.Assets.PrefabTemplates;
 using TheRedPlague.Content.Infection;
+using TheRedPlague.Framework.Behaviour.Deletion;
 using UnityEngine;
+using Object = UnityEngine.Object;
 
 namespace TheRedPlague.Content.Act1.FloatingIsland;
 
+[Obsolete("This prefab was removed in Act 3. Instances within 5 meters of the old spawn location will be removed.")]
 [PrefabClass]
 public static class InfectionLaserTerminal
 {
@@ -24,6 +28,11 @@ public static class InfectionLaserTerminal
             var terminalObj = go.transform.Find("terminal");
             var disable = trigger.GetComponent<PrecursorDisableGunTerminalArea>();
             Object.DestroyImmediate(disable);
+            
+            var destroy = go.AddComponent<DestroyWhenNearLocation>();
+            destroy.maxSqrDistance = 5 * 5;
+            destroy.location = new Vector3(-60.053f, 301.044f, -23.278f);
+            
             /*
             var originalTerminal = terminalObj.GetComponent<PrecursorDisableGunTerminal>();
             var terminal = terminalObj.gameObject.AddComponent<DisableDomeTerminal>();
@@ -41,8 +50,6 @@ public static class InfectionLaserTerminal
             // implement custom modifications here
         };
         infectionLaserTerminalPrefab.SetGameObject(infectionLaserTerminalTemplate);
-        infectionLaserTerminalPrefab.SetSpawns(new SpawnLocation(new Vector3(-60.053f, 301.044f, -23.278f),
-            Vector3.up * 163));
         infectionLaserTerminalPrefab.Register();
     }
 }
