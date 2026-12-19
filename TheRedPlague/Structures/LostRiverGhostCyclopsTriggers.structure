@@ -1,0 +1,71 @@
+{
+  "Entities": [
+    {
+      "classId": "GhostCyclopsTriggerLRBase1",
+      "id": "65733382-2f6b-4e0e-87f2-5cdd2621cb19",
+      "position": {
+        "x": -488.7803,
+        "y": -837.2567,
+        "z": 323.571777
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "GhostCyclopsTriggerLRBase2",
+      "id": "fee98e69-998a-4d72-bffd-095c13932cbf",
+      "position": {
+        "x": -671.2061,
+        "y": -769.279968,
+        "z": 530.4567
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "GhostCyclopsTriggerLRAncientSkeleton",
+      "id": "e3376bb1-b31c-4bf1-9622-6d46b1022b97",
+      "position": {
+        "x": -763.0737,
+        "y": -685.842957,
+        "z": -361.458984
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    }
+  ],
+  "IsSorted": false
+}

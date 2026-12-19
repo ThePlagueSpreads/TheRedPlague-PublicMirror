@@ -1,0 +1,27 @@
+{
+  "Entities": [
+    {
+      "classId": "ChaosPlagueHeart",
+      "id": "790a3fbe-60e8-4381-a97e-90167ad8a65f",
+      "position": {
+        "x": -1127.12793,
+        "y": -405.352783,
+        "z": 1130.247
+      },
+      "rotation": {
+        "x": -0.0346780829,
+        "y": 0.892870069,
+        "z": 0.06981258,
+        "w": 0.443516374
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    }
+  ],
+  "IsSorted": false
+}

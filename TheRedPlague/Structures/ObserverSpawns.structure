@@ -1,0 +1,313 @@
+{
+  "Entities": [
+    {
+      "classId": "ObserverSpawner",
+      "id": "aa81a5f9-caac-425f-b1f3-90bd35f377df",
+      "position": {
+        "x": 67.10881,
+        "y": -40.38405,
+        "z": -407.020569
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "ObserverSpawner",
+      "id": "93265aed-b275-4548-9a56-a99dcf3fa7a9",
+      "position": {
+        "x": -268.0539,
+        "y": -66.88479,
+        "z": 92.04228
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "ObserverSpawner",
+      "id": "73c63b58-e32f-4245-82a8-8e266e0bdfa1",
+      "position": {
+        "x": -384.37735,
+        "y": -150.809448,
+        "z": 725.0577
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "ObserverSpawner",
+      "id": "b7a7847a-d182-44f2-a3cc-230bfa17c6d7",
+      "position": {
+        "x": -823.649353,
+        "y": -140.714691,
+        "z": 265.235352
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "ObserverSpawner",
+      "id": "8e815dc8-410e-4f4c-a029-37722f1e1cdb",
+      "position": {
+        "x": -1076.82507,
+        "y": -202.518448,
+        "z": -6.402829
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "ObserverSpawner",
+      "id": "53247f8d-6da5-4362-8b55-16916c9db4b4",
+      "position": {
+        "x": -1263.15369,
+        "y": -204.363281,
+        "z": -43.51713
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "ObserverSpawner",
+      "id": "53ed4e97-e2c8-42f8-9fb0-8f6b0f42daa0",
+      "position": {
+        "x": -588.780945,
+        "y": -195.056244,
+        "z": -788.999
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "ObserverSpawner",
+      "id": "09fd0247-7d0b-45c5-8fb3-6beb02b35ce8",
+      "position": {
+        "x": 220.857758,
+        "y": -229.101974,
+        "z": -1411.779
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "ObserverSpawner",
+      "id": "807b7f33-0167-4264-9683-3eb8bc3dd86c",
+      "position": {
+        "x": 488.8366,
+        "y": -167.458511,
+        "z": -1203.30615
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "ObserverSpawner",
+      "id": "891fdb41-638c-4cd7-988b-eab8356e69fb",
+      "position": {
+        "x": 1363.89258,
+        "y": -41.48183,
+        "z": -428.4548
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "ObserverSpawner",
+      "id": "1309a835-12d7-4e62-9bb8-30fa475c89e5",
+      "position": {
+        "x": 1337.94214,
+        "y": -235.050674,
+        "z": 776.094055
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "ObserverSpawner",
+      "id": "777165e1-ee91-4cba-916d-fa75bd0ecf9b",
+      "position": {
+        "x": 450.508575,
+        "y": -119.5336,
+        "z": 521.01416
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "ObserverSpawner",
+      "id": "065432a3-6238-4108-86a2-3745fb01a3b9",
+      "position": {
+        "x": 235.0889,
+        "y": -122.77977,
+        "z": 970.6283
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "ObserverSpawner",
+      "id": "a91fa7d5-dd5b-49fd-9e03-343a3455a1fc",
+      "position": {
+        "x": -211.160355,
+        "y": -349.042267,
+        "z": 1009.12695
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    }
+  ],
+  "IsSorted": false
+}

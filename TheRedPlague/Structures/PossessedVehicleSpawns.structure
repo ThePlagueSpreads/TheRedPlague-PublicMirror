@@ -1,0 +1,1039 @@
+{
+  "Entities": [
+    {
+      "classId": "SuckerController",
+      "id": "bbb46a71-610a-4646-ab16-900d0dd956dc",
+      "position": {
+        "x": -323.422943,
+        "y": -105.830757,
+        "z": 512.9098
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "PossessedSeamoth",
+      "id": "ae6c7717-46bf-4a9f-933c-95900a5a2426",
+      "position": {
+        "x": -326.371826,
+        "y": -105.716072,
+        "z": 513.144165
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "PossessedSeamoth",
+      "id": "23e7cbc6-911e-49b5-8825-2ffaf4410d49",
+      "position": {
+        "x": -457.081146,
+        "y": -129.065628,
+        "z": 522.123047
+      },
+      "rotation": {
+        "x": 0.152143687,
+        "y": 2.32830644E-10,
+        "z": 0.249509528,
+        "w": 0.956345856
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "116b6d11-e0a0-4811-bcbe-2357947b4891",
+      "position": {
+        "x": -457.248657,
+        "y": -128.750061,
+        "z": 519.6676
+      },
+      "rotation": {
+        "x": 0.09638224,
+        "y": 0.0,
+        "z": -0.335709423,
+        "w": 0.937021732
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "f49eb089-3810-4be5-b0a6-69c5f0e39c99",
+      "position": {
+        "x": 190.037384,
+        "y": -79.6213455,
+        "z": 99.004715
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "388697d1-91a8-4a6d-b6b4-30efe9126678",
+      "position": {
+        "x": 189.06691,
+        "y": -80.76975,
+        "z": 105.695129
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "PossessedSeamoth",
+      "id": "8fc450dc-a5fc-4d51-980f-bb3481e07573",
+      "position": {
+        "x": 190.827377,
+        "y": -79.1256561,
+        "z": 101.391159
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "PossessedSeamoth",
+      "id": "e0799546-0349-4d93-9c86-70a24daec185",
+      "position": {
+        "x": 519.675964,
+        "y": -113.793663,
+        "z": 181.637543
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "1fccb791-91a5-4a16-9e5c-170cf8de0d42",
+      "position": {
+        "x": 518.8542,
+        "y": -117.867767,
+        "z": 187.531418
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "328ee631-bcd4-4110-a356-ed35e431d358",
+      "position": {
+        "x": 520.659546,
+        "y": -117.824333,
+        "z": 175.1412
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "52d9ccc7-f4f7-40d0-b62d-6408b0f8aedd",
+      "position": {
+        "x": 522.18396,
+        "y": -114.849854,
+        "z": 180.455963
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "43b8bcc5-2508-4667-b016-b8451845c668",
+      "position": {
+        "x": 516.508667,
+        "y": -116.129036,
+        "z": 178.274368
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "0e802d46-b142-4e3c-aa5d-ea72ea90f50d",
+      "position": {
+        "x": 394.836151,
+        "y": -104.890877,
+        "z": 434.2185
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "209131ea-bfe9-4ce7-aabd-798c71429e21",
+      "position": {
+        "x": 393.325775,
+        "y": -103.989914,
+        "z": 437.468964
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "1a94eb0a-7bba-4980-9fd7-c5e83d78660a",
+      "position": {
+        "x": 392.3318,
+        "y": -104.7469,
+        "z": 434.308
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "PossessedSeamoth",
+      "id": "becea68e-e4f3-4079-a6b4-2d3615abb8bc",
+      "position": {
+        "x": 393.365173,
+        "y": -102.29538,
+        "z": 434.3735
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "PossessedSeamoth",
+      "id": "ca36ad98-ddd1-4b0d-a911-24666083a6b4",
+      "position": {
+        "x": -596.1829,
+        "y": -16.8339062,
+        "z": -995.8664
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "47d59f6f-6064-4624-8319-9208b00625f1",
+      "position": {
+        "x": -597.165344,
+        "y": -16.9645214,
+        "z": -995.670166
+      },
+      "rotation": {
+        "x": -0.07676758,
+        "y": 0.0,
+        "z": 0.6838135,
+        "w": 0.7256072
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "f1b5c14b-844a-48b3-be35-07372cee4e79",
+      "position": {
+        "x": -595.210938,
+        "y": -16.954134,
+        "z": -995.7371
+      },
+      "rotation": {
+        "x": -0.122758664,
+        "y": 0.0,
+        "z": -0.6731859,
+        "w": 0.7292127
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "1079c3f5-551a-452f-9726-be63a7609bb2",
+      "position": {
+        "x": -596.967,
+        "y": -17.5545979,
+        "z": -994.544067
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.851139545,
+        "w": 0.524939537
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "PossessedSeamoth",
+      "id": "3e612cad-f19e-4295-b25a-ad6918c80911",
+      "position": {
+        "x": 777.242249,
+        "y": -20.9700356,
+        "z": 119.358406
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "ece7ac0f-c78b-4d2b-8164-cb3b7b4fad37",
+      "position": {
+        "x": 778.0129,
+        "y": -20.567728,
+        "z": 119.45636
+      },
+      "rotation": {
+        "x": -0.11807894,
+        "y": 0.0,
+        "z": -0.43634,
+        "w": 0.892000437
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "5b148b5a-c462-4506-98eb-f3d155994fe7",
+      "position": {
+        "x": 731.262634,
+        "y": -58.04657,
+        "z": 107.260033
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "a9936225-aca7-449e-84f2-3e1918365776",
+      "position": {
+        "x": 721.0883,
+        "y": -51.219677,
+        "z": 110.263336
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "45a63e7f-b845-418b-8c06-bf01d534f6d9",
+      "position": {
+        "x": 727.5914,
+        "y": -44.0325279,
+        "z": 105.868553
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "PossessedExosuit",
+      "id": "c0375e10-50ac-4cc3-bca8-576780386f82",
+      "position": {
+        "x": 782.2108,
+        "y": -58.7787132,
+        "z": 126.419067
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0001863559,
+        "z": 0.0,
+        "w": -1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 100,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "1301f428-81ac-4cba-bcab-ee61b7e8a493",
+      "position": {
+        "x": 781.992737,
+        "y": -57.9279251,
+        "z": 127.187523
+      },
+      "rotation": {
+        "x": 0.743921,
+        "y": 0.0,
+        "z": 0.176573575,
+        "w": 0.644517958
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "03de052f-925d-4881-9fd9-3951900d8015",
+      "position": {
+        "x": -541.9981,
+        "y": -81.36751,
+        "z": -272.9009
+      },
+      "rotation": {
+        "x": -0.05707632,
+        "y": 0.859750748,
+        "z": 0.100800142,
+        "w": 0.497403562
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 0.9999999,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "PossessedSeamoth",
+      "id": "c5330fbd-9b84-458d-91dd-bfbf061b2f07",
+      "position": {
+        "x": -541.039246,
+        "y": -81.10602,
+        "z": -273.4519
+      },
+      "rotation": {
+        "x": -0.32031697,
+        "y": -0.04367493,
+        "z": -0.5215781,
+        "w": 0.7895859
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "6ede9bd6-ea78-4b4b-ab68-fb58bcb6cfbc",
+      "position": {
+        "x": -376.124664,
+        "y": -73.64077,
+        "z": -458.301331
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "3de37b52-a838-4bf1-839e-a575d09ba960",
+      "position": {
+        "x": -378.9175,
+        "y": -73.56727,
+        "z": -457.139526
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.589086235,
+        "z": 0.0,
+        "w": 0.808070242
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "PossessedSeamoth",
+      "id": "19a32e72-2dc7-4f7c-a3eb-c6ab5004f2d6",
+      "position": {
+        "x": -377.995453,
+        "y": -73.23274,
+        "z": -458.2761
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "PossessedExosuit",
+      "id": "ba24b5b1-a5e7-4f04-aa93-0e21821b387f",
+      "position": {
+        "x": -898.9591,
+        "y": -756.230652,
+        "z": -108.967743
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "d66fc797-9c89-4e08-8ce8-541f34d4bf83",
+      "position": {
+        "x": -897.029541,
+        "y": -755.715942,
+        "z": -110.993149
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.238818049,
+        "z": 0.0,
+        "w": 0.9710643
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "e38783a4-5e3d-4c45-a14b-26e156902aba",
+      "position": {
+        "x": -900.9675,
+        "y": -755.715942,
+        "z": -107.165207
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.982711554,
+        "z": 0.0,
+        "w": -0.185143247
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "PossessedExosuit",
+      "id": "00a778c6-a24f-49f2-8c17-b0d75aa1582c",
+      "position": {
+        "x": -558.887451,
+        "y": -838.882935,
+        "z": 382.0106
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "d81a93a8-705b-4333-9511-e8ba98a02848",
+      "position": {
+        "x": -561.6302,
+        "y": -838.671265,
+        "z": 382.843872
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.809385955,
+        "z": 0.0,
+        "w": 0.587277055
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "c580778c-d0ee-473b-b4c5-49d4bece096e",
+      "position": {
+        "x": -556.3103,
+        "y": -838.671265,
+        "z": 381.789978
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.574663,
+        "z": 0.0,
+        "w": 0.818390131
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "PossessedExosuit",
+      "id": "161c1f00-aa92-4762-9991-fcbf09ea651b",
+      "position": {
+        "x": -88.86792,
+        "y": -807.6746,
+        "z": 357.50943
+      },
+      "rotation": {
+        "x": 9.214E-08,
+        "y": 0.03336455,
+        "z": -3.49245965E-10,
+        "w": 0.9994433
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "bb59c3d9-3f16-4766-ac3d-7c7b22d54f1c",
+      "position": {
+        "x": -90.46016,
+        "y": -807.9153,
+        "z": 355.96814
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "65b361ee-4ddf-44b3-9288-e6a8191348a6",
+      "position": {
+        "x": -87.7552948,
+        "y": -807.9153,
+        "z": 359.441132
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.9882603,
+        "z": 0.0,
+        "w": 0.15277943
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "PossessedExosuit",
+      "id": "65b9c3ab-4b87-4fac-b6d0-721693754335",
+      "position": {
+        "x": 381.210938,
+        "y": -855.392151,
+        "z": 773.483337
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "3b5befbb-9009-4957-8348-5c8049b508ee",
+      "position": {
+        "x": 385.602844,
+        "y": -855.7595,
+        "z": 774.97345
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.6975777,
+        "z": 0.0,
+        "w": 0.716509163
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "90d5fcd7-5d73-45db-a002-7c0c5cb87c37",
+      "position": {
+        "x": 378.814728,
+        "y": -855.7595,
+        "z": 774.362
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.7520916,
+        "z": 0.0,
+        "w": -0.6590587
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "PossessedExosuit",
+      "id": "bceff365-d3b7-4a36-9e23-d3317a1b09e0",
+      "position": {
+        "x": -475.672668,
+        "y": -736.2574,
+        "z": -54.2128143
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "5875ff4f-64fb-414e-bba8-8b0c3300571a",
+      "position": {
+        "x": -472.463837,
+        "y": -736.450439,
+        "z": -53.76584
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.8073898,
+        "z": 0.0,
+        "w": 0.5900184
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerController",
+      "id": "02f770f0-01e0-410b-84c2-954e7413f7e0",
+      "position": {
+        "x": -477.8033,
+        "y": -736.450439,
+        "z": -54.0842743
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.710105,
+        "z": 0.0,
+        "w": -0.7040958
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    }
+  ],
+  "IsSorted": false
+}

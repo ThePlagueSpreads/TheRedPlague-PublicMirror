@@ -1,0 +1,7028 @@
+{
+  "Entities": [
+    {
+      "classId": "MazeBase",
+      "id": "fac11971-baa1-456e-b206-0b03850f6901",
+      "position": {
+        "x": -1241.43237,
+        "y": -234.64209,
+        "z": 727.3104
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.220538214,
+        "z": 0.0,
+        "w": 0.975378335
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "FleshProp3",
+      "id": "ecbcf00a-546b-49af-93f1-893b73b25065",
+      "position": {
+        "x": -1244.28992,
+        "y": -239.007172,
+        "z": 717.3524
+      },
+      "rotation": {
+        "x": 0.5345805,
+        "y": -0.297682941,
+        "z": 0.3380569,
+        "w": 0.715070665
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "CoreHolderGeneric",
+      "id": "e9ffe922-3648-4f78-9eb9-79ffbd042799",
+      "position": {
+        "x": -1241.06812,
+        "y": -237.507629,
+        "z": 728.622864
+      },
+      "rotation": {
+        "x": 0.993564665,
+        "y": 0.103424676,
+        "z": 0.00416306173,
+        "w": 0.0459931828
+      },
+      "scale": {
+        "x": 0.08961505,
+        "y": 0.08961506,
+        "z": 0.08961505
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "MimicPeeper",
+      "id": "fef30a4b-625c-4326-bec1-4e4324ae4184",
+      "position": {
+        "x": -1246.68787,
+        "y": -234.336121,
+        "z": 718.6115
+      },
+      "rotation": {
+        "x": -0.03808541,
+        "y": 0.0406577177,
+        "z": -0.0341521874,
+        "w": 0.997862756
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "Dangler",
+      "id": "e96a054c-d8a3-4f5f-8be7-40f3a6b23140",
+      "position": {
+        "x": -1288.72192,
+        "y": -255.078644,
+        "z": 718.9552
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.6534464,
+        "w": 0.7569728
+      },
+      "scale": {
+        "x": 3.21389318,
+        "y": 3.21389318,
+        "z": 3.21389222
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "Dangler",
+      "id": "96b5c9c5-0d1a-4dbd-a13a-2b0979461bc1",
+      "position": {
+        "x": -1282.76025,
+        "y": -255.078644,
+        "z": 731.109436
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.6534464,
+        "w": 0.7569728
+      },
+      "scale": {
+        "x": 3.21389341,
+        "y": 3.21389341,
+        "z": 3.21389222
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "Dangler",
+      "id": "aeca6f2a-45c8-4d55-aa87-5a89c2ee9761",
+      "position": {
+        "x": -1294.22974,
+        "y": -244.954987,
+        "z": 703.415039
+      },
+      "rotation": {
+        "x": -0.756277859,
+        "y": -0.652846456,
+        "z": -0.0279939286,
+        "w": 0.0324290432
+      },
+      "scale": {
+        "x": 3.213893,
+        "y": 3.2138958,
+        "z": 3.21389079
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "GorePile2",
+      "id": "6683cbfc-8b7b-4ca4-b442-40890616c006",
+      "position": {
+        "x": -1285.63623,
+        "y": -234.05072,
+        "z": 703.833557
+      },
+      "rotation": {
+        "x": 0.233999476,
+        "y": -0.0333652459,
+        "z": -0.7595731,
+        "w": 0.605953634
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight1High",
+      "id": "094c2b51-3a6e-4785-88f0-c03c7391e770",
+      "position": {
+        "x": -1265.17957,
+        "y": -236.035034,
+        "z": 726.9752
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "PlagueAltarFragment",
+      "id": "cf4e7a03-3bad-4efe-9b9a-84fa7f08381e",
+      "position": {
+        "x": -1255.36133,
+        "y": -225.555481,
+        "z": 697.945557
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.5008489,
+        "z": 0.0,
+        "w": 0.8655348
+      },
+      "scale": {
+        "x": 1.539852,
+        "y": 1.53985214,
+        "z": 1.539852
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight2Medium",
+      "id": "9f2e5244-c4cf-4d1c-bbe9-b44fae8ec6b3",
+      "position": {
+        "x": -1254.14429,
+        "y": -224.911591,
+        "z": 702.9144
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight1Medium",
+      "id": "1c86dd19-5070-4dd0-adb5-9ddca6edbcae",
+      "position": {
+        "x": -1258.37708,
+        "y": -223.627869,
+        "z": 698.4329
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight1Medium",
+      "id": "05bf0d9c-5bae-4d5c-8a5c-e238856d5ddb",
+      "position": {
+        "x": -1253.01111,
+        "y": -223.627869,
+        "z": 695.4037
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight2Medium",
+      "id": "b0eda408-aeae-4a5b-978a-742f81109cc1",
+      "position": {
+        "x": -1258.38843,
+        "y": -224.911591,
+        "z": 690.757751
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_oxygentankblue",
+      "id": "59504b23-eeda-4a59-8dec-3ce863554770",
+      "position": {
+        "x": -1250.43091,
+        "y": -225.204285,
+        "z": 698.399048
+      },
+      "rotation": {
+        "x": 0.703555465,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.71064043
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_pulleyf",
+      "id": "f72c78f6-ea08-4390-b399-35e1038352bf",
+      "position": {
+        "x": -1256.14258,
+        "y": -225.378937,
+        "z": 686.6348
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7254727,
+        "w": 0.688250959
+      },
+      "scale": {
+        "x": 1.56991053,
+        "y": 1.56991053,
+        "z": 1.56991053
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "GorePile1",
+      "id": "f764982e-f5e1-4b77-8fb9-b59643dc879c",
+      "position": {
+        "x": -1253.83179,
+        "y": -225.555481,
+        "z": 698.25354
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "GorePile1",
+      "id": "ab57a842-2d34-4604-b600-58325654f0e0",
+      "position": {
+        "x": -1256.53979,
+        "y": -225.777618,
+        "z": 695.1531
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.61041284,
+        "y": 1.61041284,
+        "z": 1.61041284
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "GorePile2",
+      "id": "49d266e3-ee0e-4813-b2e5-f43a34e47c9c",
+      "position": {
+        "x": -1260.51721,
+        "y": -225.5521,
+        "z": 696.7447
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "FuckYou",
+      "id": "d2f3bb07-b056-4e30-9b83-f69ee047ce04",
+      "position": {
+        "x": -1251.79724,
+        "y": -225.200165,
+        "z": 704.8805
+      },
+      "rotation": {
+        "x": 0.0171915013,
+        "y": 0.452068329,
+        "z": -0.0332127,
+        "w": 0.891199
+      },
+      "scale": {
+        "x": 0.184801683,
+        "y": 0.184801757,
+        "z": 0.184801683
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "FuckYou",
+      "id": "60345f6b-16d3-4ff1-b957-15355fe067a0",
+      "position": {
+        "x": -1258.39,
+        "y": -225.200165,
+        "z": 690.9366
+      },
+      "rotation": {
+        "x": -0.0145978536,
+        "y": 0.974617839,
+        "z": -0.0344315842,
+        "w": 0.2207295
+      },
+      "scale": {
+        "x": 0.1848017,
+        "y": 0.184801787,
+        "z": 0.1848017
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "FleshWall",
+      "id": "a0fc8a33-8f63-4b2c-8973-f3d052c9811b",
+      "position": {
+        "x": -1249.8291,
+        "y": -224.026184,
+        "z": 696.6475
+      },
+      "rotation": {
+        "x": 0.216260314,
+        "y": 0.0517725274,
+        "z": 0.970447242,
+        "w": 0.09371933
+      },
+      "scale": {
+        "x": 0.307837516,
+        "y": 0.2685186,
+        "z": 0.3078375
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedHangingPlant",
+      "id": "5faeb5f0-c935-4be7-96c3-983a3a6507ad",
+      "position": {
+        "x": -1256.024,
+        "y": -222.595825,
+        "z": 688.5694
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 0.74639,
+        "y": 0.74639,
+        "z": 0.74639
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedHangingPlant",
+      "id": "7710a69d-bfce-4e11-8b55-af7753434aa4",
+      "position": {
+        "x": -1255.47449,
+        "y": -222.595825,
+        "z": 704.5894
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.191923082,
+        "z": 0.0,
+        "w": 0.981409967
+      },
+      "scale": {
+        "x": 0.7173168,
+        "y": 0.717316866,
+        "z": 0.7173168
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "GorePile3",
+      "id": "926a673d-fb03-43ad-8e8b-80670de7c8e8",
+      "position": {
+        "x": -1253.22168,
+        "y": -225.784912,
+        "z": 700.363037
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 2.427146,
+        "y": 1.90884352,
+        "z": 2.427146
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "GorePile3",
+      "id": "b93a5141-ff62-499e-b7c6-40a41d98170a",
+      "position": {
+        "x": -1254.18933,
+        "y": -225.926239,
+        "z": 701.1444
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.5114363,
+        "z": 0.0,
+        "w": 0.8593212
+      },
+      "scale": {
+        "x": 2.427146,
+        "y": 1.95703685,
+        "z": 2.427146
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "add0398c-f764-4c17-b34b-e2671e2fd567",
+      "position": {
+        "x": -1247.31616,
+        "y": -224.085754,
+        "z": 702.1828
+      },
+      "rotation": {
+        "x": 0.304208964,
+        "y": 0.0,
+        "z": 0.6383236,
+        "w": 0.707106769
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "12754f12-53cc-456c-93ec-740dfd2221e3",
+      "position": {
+        "x": -1251.98218,
+        "y": -222.715088,
+        "z": 701.725952
+      },
+      "rotation": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "423855b0-b42f-4f18-bde8-554cd02bac09",
+      "position": {
+        "x": -1251.92188,
+        "y": -224.290466,
+        "z": 692.9165
+      },
+      "rotation": {
+        "x": 0.369801164,
+        "y": 0.5710782,
+        "z": -0.605978668,
+        "w": 0.412197441
+      },
+      "scale": {
+        "x": 2.1265223,
+        "y": 0.69703716,
+        "z": 2.23198056
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "3a8db65f-f82b-4bbb-a9b7-a409a3a933d0",
+      "position": {
+        "x": -1256.9408,
+        "y": -222.715088,
+        "z": 686.9293
+      },
+      "rotation": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "1623daee-d7ab-4a78-92b6-137c511f2415",
+      "position": {
+        "x": -1264.0603,
+        "y": -225.5521,
+        "z": 689.376953
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "364eaff4-7ec8-4270-b485-189b98098b75",
+      "position": {
+        "x": -1262.88647,
+        "y": -222.715088,
+        "z": 690.8756
+      },
+      "rotation": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "FleshStalker",
+      "id": "81284c88-9986-41b1-be32-3a7c02ce070a",
+      "position": {
+        "x": -1229.11487,
+        "y": -235.28714,
+        "z": 702.658752
+      },
+      "rotation": {
+        "x": 0.0527713,
+        "y": 0.216041073,
+        "z": 0.2141713,
+        "w": 0.95114255
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "OrgansProp1",
+      "id": "a6037bd5-0e31-4de8-8b12-c96472552aa4",
+      "position": {
+        "x": -1258.137,
+        "y": -224.151489,
+        "z": 685.726563
+      },
+      "rotation": {
+        "x": -0.16324909,
+        "y": 0.239526823,
+        "z": -0.187536851,
+        "w": 0.938513
+      },
+      "scale": {
+        "x": 0.3134238,
+        "y": 0.3134238,
+        "z": 0.3134238
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "OrgansProp3",
+      "id": "40c063fc-ba54-4bf6-a01e-6356d3a16a6f",
+      "position": {
+        "x": -1247.923,
+        "y": -222.715088,
+        "z": 706.111267
+      },
+      "rotation": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 0.316172421,
+        "y": 0.316172421,
+        "z": 0.316172421
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "Veins1",
+      "id": "1bc6f952-39d1-4e2e-b653-2e95b3ec556e",
+      "position": {
+        "x": -1249.13062,
+        "y": -225.198669,
+        "z": 688.053955
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "MimicPeeper",
+      "id": "433c67ad-6ba5-4cce-9ffd-9b0593ab5d34",
+      "position": {
+        "x": -1229.18652,
+        "y": -234.52124,
+        "z": 698.160156
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "MimicPeeper",
+      "id": "3adff745-b8b8-4461-b987-bd66e504689b",
+      "position": {
+        "x": -1228.26343,
+        "y": -234.52124,
+        "z": 696.4986
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "MimicPeeper",
+      "id": "0361f105-0014-4fdc-801d-02afb91fe851",
+      "position": {
+        "x": -1229.05688,
+        "y": -234.52124,
+        "z": 694.8037
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "PlagueBladderFish",
+      "id": "516c119f-a378-4243-9e12-f7e16085419a",
+      "position": {
+        "x": -1228.77942,
+        "y": -234.290955,
+        "z": 696.6736
+      },
+      "rotation": {
+        "x": 0.156145126,
+        "y": 0.0,
+        "z": 0.7423216,
+        "w": 0.651596
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "PlagueBladderFish",
+      "id": "c35b848b-ce34-430a-8e78-da0e7bf7d9ea",
+      "position": {
+        "x": -1230.26611,
+        "y": -233.7417,
+        "z": 693.726746
+      },
+      "rotation": {
+        "x": 0.156145126,
+        "y": 0.0,
+        "z": 0.7423216,
+        "w": 0.651596
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "PlagueBladderFish",
+      "id": "af8b6876-6ac6-4ad6-a257-c4fd04f2de50",
+      "position": {
+        "x": -1227.03137,
+        "y": -234.6507,
+        "z": 691.115845
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "Stabby",
+      "id": "79f244a0-7539-4ad3-a3b1-71185e27bc70",
+      "position": {
+        "x": -1232.93091,
+        "y": -234.300171,
+        "z": 689.914734
+      },
+      "rotation": {
+        "x": 0.236237645,
+        "y": 0.0,
+        "z": 0.620821953,
+        "w": 0.747510433
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "Stabby",
+      "id": "c196f077-01b4-4ac4-9be7-c3b60161789b",
+      "position": {
+        "x": -1227.5426,
+        "y": -233.215088,
+        "z": 703.955566
+      },
+      "rotation": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "SkeletonCorpse",
+      "id": "28e6f103-3b3d-4a0c-abd7-99dff7ec7e3d",
+      "position": {
+        "x": -1253.061,
+        "y": -234.762146,
+        "z": 704.084961
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedBrainCoral",
+      "id": "0611eb0b-7f1c-480d-8f19-9b1c1e067ad6",
+      "position": {
+        "x": -1265.77844,
+        "y": -235.7261,
+        "z": 731.1232
+      },
+      "rotation": {
+        "x": -0.7071068,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "scale": {
+        "x": 1.187024,
+        "y": 1.187024,
+        "z": 1.187024
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_oxygentankyellow",
+      "id": "c81e7956-2f95-4188-8aa6-14f604979fa4",
+      "position": {
+        "x": -1264.18591,
+        "y": -235.7261,
+        "z": 716.371765
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7511681,
+        "z": 0.0,
+        "w": 0.660111
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_entrcomp",
+      "id": "13cdc965-799f-4658-bd1f-26792c1e1da5",
+      "position": {
+        "x": -1263.3833,
+        "y": -235.6961,
+        "z": 716.1073
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.490329832,
+        "z": 0.0,
+        "w": 0.87153697
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "MimicPeeper",
+      "id": "413aede8-87d9-4847-a448-b30d237fa94e",
+      "position": {
+        "x": -1241.37073,
+        "y": -234.815674,
+        "z": 728.396362
+      },
+      "rotation": {
+        "x": -0.638323545,
+        "y": 0.0,
+        "z": 0.304208934,
+        "w": 0.7071068
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_hangingmonitor",
+      "id": "421a41ec-5c4c-4a90-949a-d3cefbd9d520",
+      "position": {
+        "x": -1219.52637,
+        "y": -233.103943,
+        "z": 704.2103
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.8121589,
+        "z": 0.0,
+        "w": 0.5834363
+      },
+      "scale": {
+        "x": 0.75652,
+        "y": 0.75652,
+        "z": 0.75652
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "04a07ec0-e3f4-4285-a087-688215fdb142",
+      "id": "be1e9bc7-47c1-4b99-8d2d-6aec1dedbbb0",
+      "position": {
+        "x": -1220.627,
+        "y": -236.046143,
+        "z": 701.0778
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.5378359,
+        "z": 0.0,
+        "w": 0.8430496
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "b4ec5044-5519-4743-b61b-92a8b6fe4a32",
+      "id": "e67511bb-6c37-47a1-aaf3-692ae84eb9c8",
+      "position": {
+        "x": -1221.21973,
+        "y": -234.917664,
+        "z": 704.3535
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "b4ec5044-5519-4743-b61b-92a8b6fe4a32",
+      "id": "5ae84727-9f16-48e0-b0fb-11a95d8c77d2",
+      "position": {
+        "x": -1236.40723,
+        "y": -234.917664,
+        "z": 702.1749
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "MutantDiver1",
+      "id": "ad0865a2-6f46-4a89-b40a-112141f2dadc",
+      "position": {
+        "x": -1251.4917,
+        "y": -234.3685,
+        "z": 688.147
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "MutantDiver2",
+      "id": "475dd412-63e0-4e41-b641-b5148bf1996a",
+      "position": {
+        "x": -1279.397,
+        "y": -234.202515,
+        "z": 717.634033
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_paper_pile_019",
+      "id": "847bcc2f-63f8-4c03-b63a-86b5a7d82867",
+      "position": {
+        "x": -1279.12793,
+        "y": -235.698883,
+        "z": 718.1091
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.406494617,
+        "z": 0.0,
+        "w": 0.9136532
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_paper_pile_019",
+      "id": "0d5aa79b-3968-4355-ac9c-0a18f2adb478",
+      "position": {
+        "x": -1274.14136,
+        "y": -235.732086,
+        "z": 725.7697
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9359496,
+        "z": 0.0,
+        "w": 0.35213393
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_paper_pile_03",
+      "id": "603bbef7-3082-4107-b2e8-01c3193ede4a",
+      "position": {
+        "x": -1275.44641,
+        "y": -235.732086,
+        "z": 725.174561
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.428700984,
+        "z": 0.0,
+        "w": 0.9034465
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_paper_pile_03",
+      "id": "13cea139-1c08-4f66-bf76-349af66116a8",
+      "position": {
+        "x": -1282.18652,
+        "y": -235.697662,
+        "z": 711.794739
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.428700984,
+        "z": 0.0,
+        "w": 0.9034465
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_paper_pile_08",
+      "id": "da01daad-de3d-4ae7-b6b2-7205df06fb5d",
+      "position": {
+        "x": -1281.644,
+        "y": -235.698883,
+        "z": 702.251953
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.441337019,
+        "z": 0.0,
+        "w": 0.8973415
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_paper_pile_08",
+      "id": "9681a20f-56cb-46a8-bd14-02ae16fca056",
+      "position": {
+        "x": -1281.25928,
+        "y": -235.698883,
+        "z": 701.5537
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.441337019,
+        "z": 0.0,
+        "w": 0.8973415
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_paper_pile_017",
+      "id": "e050289d-1f6d-417b-ad0c-8e63b09d2c1b",
+      "position": {
+        "x": -1278.20361,
+        "y": -235.697662,
+        "z": 700.562439
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.42118448,
+        "z": 0.0,
+        "w": 0.906975031
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "b4ec5044-5519-4743-b61b-92a8b6fe4a32",
+      "id": "a75333a0-9a0d-4532-8ca1-e5428303cd6f",
+      "position": {
+        "x": -1265.16479,
+        "y": -234.641388,
+        "z": 694.5812
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_paper_pile_03",
+      "id": "60135bc7-80d3-41d3-b47a-5f1afbf56097",
+      "position": {
+        "x": -1269.17419,
+        "y": -235.698883,
+        "z": 696.1922
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_paper_pile_06",
+      "id": "1f0e383a-0e80-4529-828c-779d84a883a2",
+      "position": {
+        "x": -1263.16626,
+        "y": -235.698883,
+        "z": 693.45166
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_paper_pile_015",
+      "id": "263df508-cde7-4ac7-892e-0491cb8078df",
+      "position": {
+        "x": -1254.34167,
+        "y": -235.698883,
+        "z": 689.0681
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.453201562,
+        "z": 0.0,
+        "w": 0.8914081
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_paper_pile_015",
+      "id": "df3904cc-432d-4108-9237-568b98a1122c",
+      "position": {
+        "x": -1248.9176,
+        "y": -235.732086,
+        "z": 688.3517
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.5109835,
+        "z": 0.0,
+        "w": 0.85959053
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_paper_pile_019",
+      "id": "7aedf3fc-a8f8-4653-9667-67107a05f609",
+      "position": {
+        "x": -1248.791,
+        "y": -235.732086,
+        "z": 691.8249
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_paper_pile_019",
+      "id": "42cfe0e9-0fe8-4a8a-97f1-43acd1dddba9",
+      "position": {
+        "x": -1256.59521,
+        "y": -235.698883,
+        "z": 695.7103
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.459283143,
+        "z": 0.0,
+        "w": 0.8882899
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_paper_pile_06",
+      "id": "54a61339-1a3b-464f-bd1d-3212da6520be",
+      "position": {
+        "x": -1265.562,
+        "y": -235.698883,
+        "z": 694.365
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_pulleyf",
+      "id": "7ffd9673-e69c-43d5-bc24-a04adbe95673",
+      "position": {
+        "x": -1257.97412,
+        "y": -235.754272,
+        "z": 727.7524
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.6709327,
+        "w": 0.741518259
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_powerpoint",
+      "id": "08f6bf65-9aa4-4dd6-912e-644c42c7f617",
+      "position": {
+        "x": -1247.17529,
+        "y": -232.435486,
+        "z": 714.8096
+      },
+      "rotation": {
+        "x": 0.3280563,
+        "y": -0.3492695,
+        "z": -0.639764965,
+        "w": 0.6009083
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "90148ef8-fda4-4a95-b2bc-d570543a1ecf",
+      "id": "f4738326-20e2-44b8-bf84-0b5f99f7500f",
+      "position": {
+        "x": -1242.62061,
+        "y": -232.167236,
+        "z": 718.75415
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.6012186,
+        "w": 0.799084663
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "f0e96bd9-eae9-43cd-88a3-ce105d6b8eb4",
+      "id": "1642c027-4a2b-46c8-872d-5b0942e58fc5",
+      "position": {
+        "x": -1238.58044,
+        "y": -232.197662,
+        "z": 726.6615
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.9701202,
+        "z": 0.0,
+        "w": 0.242625058
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.00000024,
+        "z": 1.00000024
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "f0e96bd9-eae9-43cd-88a3-ce105d6b8eb4",
+      "id": "cf39102f-4af4-46fa-907e-e65b4e7646ac",
+      "position": {
+        "x": -1238.26172,
+        "y": -232.197662,
+        "z": 726.540161
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9932983,
+        "z": 0.0,
+        "w": -0.115579315
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.00000024,
+        "z": 1.00000024
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "f0e96bd9-eae9-43cd-88a3-ce105d6b8eb4",
+      "id": "6db640a4-fee2-4516-af26-18cdeb7441a1",
+      "position": {
+        "x": -1237.9115,
+        "y": -232.197662,
+        "z": 726.3658
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9655545,
+        "z": 0.0,
+        "w": -0.2602013
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.00000024,
+        "z": 1.00000012
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "f0e96bd9-eae9-43cd-88a3-ce105d6b8eb4",
+      "id": "2579fdbb-a11f-460d-8a69-82f14f53fa9b",
+      "position": {
+        "x": -1237.59814,
+        "y": -232.19632,
+        "z": 726.194641
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9655545,
+        "z": 0.0,
+        "w": -0.2602013
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.00000024,
+        "z": 1.00000012
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "f0e96bd9-eae9-43cd-88a3-ce105d6b8eb4",
+      "id": "9bb5cfbf-ac35-47e4-a163-26d686c0c6fe",
+      "position": {
+        "x": -1237.36487,
+        "y": -232.19632,
+        "z": 726.1385
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9655545,
+        "z": 0.0,
+        "w": -0.2602013
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.00000024,
+        "z": 1.00000012
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "d4ed9667-a594-482a-853e-3d93f32b67e4",
+      "position": {
+        "x": -1237.17908,
+        "y": -229.747284,
+        "z": 725.2032
+      },
+      "rotation": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "6ff851ea-81b3-4bcf-81f6-b462848bc0b5",
+      "position": {
+        "x": -1235.606,
+        "y": -231.034943,
+        "z": 716.2683
+      },
+      "rotation": {
+        "x": 0.638323545,
+        "y": 0.0,
+        "z": -0.304209024,
+        "w": 0.707106769
+      },
+      "scale": {
+        "x": 2.176299,
+        "y": 2.17629933,
+        "z": 2.17629933
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_server",
+      "id": "31963263-c748-481b-a5ca-a782dfbe065c",
+      "position": {
+        "x": -1233.87988,
+        "y": -235.6977,
+        "z": 705.879944
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.522696733,
+        "z": 0.0,
+        "w": 0.852518737
+      },
+      "scale": {
+        "x": 0.8240838,
+        "y": 0.8240838,
+        "z": 0.8240838
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_server",
+      "id": "68295c2f-ba37-4a48-a81c-1d3d4b781159",
+      "position": {
+        "x": -1233.44617,
+        "y": -235.6977,
+        "z": 706.7322
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.522696733,
+        "z": 0.0,
+        "w": 0.852518737
+      },
+      "scale": {
+        "x": 0.8240838,
+        "y": 0.8240838,
+        "z": 0.8240838
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_storageboxf",
+      "id": "c4b46d37-92cd-4925-bf49-bb6b2e4edd2b",
+      "position": {
+        "x": -1234.277,
+        "y": -235.6977,
+        "z": 705.694336
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.5099584,
+        "z": 0.0,
+        "w": 0.8601991
+      },
+      "scale": {
+        "x": 1.19735134,
+        "y": 1.19735134,
+        "z": 1.19735134
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_workstation",
+      "id": "3e15b775-5262-4349-9600-6c13bb9c7bca",
+      "position": {
+        "x": -1242.84058,
+        "y": -235.729462,
+        "z": 683.739
+      },
+      "rotation": {
+        "x": 0.291189373,
+        "y": 0.2898438,
+        "z": 0.643175542,
+        "w": 0.646161437
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "MimicPeeper",
+      "id": "9bd47b80-e02b-485c-b619-af02b0be3143",
+      "position": {
+        "x": -1239.6687,
+        "y": -235.46524,
+        "z": 695.7827
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "SkeletonCorpse",
+      "id": "3b331262-d37f-40a4-9630-068fe91ac9ca",
+      "position": {
+        "x": -1233.41638,
+        "y": -234.867859,
+        "z": 710.785156
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_oxygentankblue",
+      "id": "920c40a2-141a-4c37-bf0c-2c62e7223c89",
+      "position": {
+        "x": -1277.50391,
+        "y": -235.702576,
+        "z": 722.6431
+      },
+      "rotation": {
+        "x": -0.726004839,
+        "y": -0.1317628,
+        "z": -0.120527662,
+        "w": 0.6640999
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_keyboard",
+      "id": "1ba90244-3fb0-41ed-8f50-55b48bd0c823",
+      "position": {
+        "x": -1243.08618,
+        "y": -236.105865,
+        "z": 714.808044
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.222959846,
+        "z": 0.0,
+        "w": 0.974827647
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "04a07ec0-e3f4-4285-a087-688215fdb142",
+      "id": "51878331-94db-4368-959b-bc3b72eb29d9",
+      "position": {
+        "x": -1245.01672,
+        "y": -235.844452,
+        "z": 714.073
+      },
+      "rotation": {
+        "x": 0.13208431,
+        "y": -0.702326953,
+        "z": -0.686309338,
+        "w": -0.135167047
+      },
+      "scale": {
+        "x": 0.635375261,
+        "y": 0.6353753,
+        "z": 0.6353752
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "TheRegular",
+      "id": "09dc40b3-cea9-4afb-9b33-d7105135ff1e",
+      "position": {
+        "x": -1245.12378,
+        "y": -235.859436,
+        "z": 716.5068
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9694923,
+        "z": 0.0,
+        "w": 0.245121852
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedCorpse",
+      "id": "e0647b01-b490-4957-8060-c655c383fa82",
+      "position": {
+        "x": -1241.08032,
+        "y": -235.0502,
+        "z": 728.06366
+      },
+      "rotation": {
+        "x": -0.6457556,
+        "y": 0.0,
+        "z": -0.5635405,
+        "w": 0.5151912
+      },
+      "scale": {
+        "x": 0.9999999,
+        "y": 0.9999999,
+        "z": 0.9999999
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "72570472-3a5b-4c78-a109-d54f72e76715",
+      "position": {
+        "x": -1263.52026,
+        "y": -235.805939,
+        "z": 704.6961
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "cfbc7d19-56b8-4b5c-b188-367148700daa",
+      "position": {
+        "x": -1263.5365,
+        "y": -233.247833,
+        "z": 704.82605
+      },
+      "rotation": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "b460a6a6-2a05-472c-b4bf-c76ae49d9a29",
+      "id": "63ee4545-7e78-48a0-ab35-e84b835d4d16",
+      "position": {
+        "x": -1238.376,
+        "y": -234.789612,
+        "z": 696.187256
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.5415684,
+        "z": 0.0,
+        "w": 0.840656757
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "Stabby",
+      "id": "9f40b5e1-92aa-42b0-9672-6a4ccf7fad7a",
+      "position": {
+        "x": -1272.36316,
+        "y": -231.806335,
+        "z": 714.6179
+      },
+      "rotation": {
+        "x": -0.304209262,
+        "y": 0.0,
+        "z": -0.6383234,
+        "w": 0.707106769
+      },
+      "scale": {
+        "x": 0.7252173,
+        "y": 0.7252173,
+        "z": 0.7252172
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "00d3d36d-f5ee-4203-8f01-dd52778b69f5",
+      "position": {
+        "x": -1267.46033,
+        "y": -225.375,
+        "z": 706.5114
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "GorePile1",
+      "id": "6969bc4d-e453-4ab4-a027-d4bcb1070d60",
+      "position": {
+        "x": -1261.50586,
+        "y": -225.32132,
+        "z": 703.6507
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "GorePile3",
+      "id": "17c2602b-3597-48d4-b7c4-08f9ae89a364",
+      "position": {
+        "x": -1262.08252,
+        "y": -222.724457,
+        "z": 703.9217
+      },
+      "rotation": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedHangingPlant",
+      "id": "583dff6d-487b-4c3b-9558-a6d3228a39b8",
+      "position": {
+        "x": -1261.66943,
+        "y": -222.595825,
+        "z": 703.68396
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.65072155,
+        "z": 0.0,
+        "w": 0.759316444
+      },
+      "scale": {
+        "x": 0.5923074,
+        "y": 0.592307448,
+        "z": 0.5923074
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedHangingPlant",
+      "id": "1bb52f33-05cf-4433-9eae-66d55afb5e7d",
+      "position": {
+        "x": -1261.32813,
+        "y": -222.595825,
+        "z": 704.1645
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.65072155,
+        "z": 0.0,
+        "w": 0.759316444
+      },
+      "scale": {
+        "x": 0.5923073,
+        "y": 0.592307448,
+        "z": 0.5923073
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedHangingPlant",
+      "id": "7222daf6-3e9a-4c7f-9ea1-9ff9d374097b",
+      "position": {
+        "x": -1261.80188,
+        "y": -222.595825,
+        "z": 703.2098
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.65072155,
+        "z": 0.0,
+        "w": 0.759316444
+      },
+      "scale": {
+        "x": 0.59230727,
+        "y": 0.592307448,
+        "z": 0.59230727
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "AdminFabricatorFragment",
+      "id": "b6a2d928-f155-4c37-bed8-62534dd3b71b",
+      "position": {
+        "x": -1245.57422,
+        "y": -225.1643,
+        "z": 695.3291
+      },
+      "rotation": {
+        "x": -0.279140085,
+        "y": -0.630434,
+        "z": -0.6759036,
+        "w": 0.260361671
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "Dangler",
+      "id": "4dde9d96-6503-4c3a-9251-d7ef7d1683a9",
+      "position": {
+        "x": -1249.97742,
+        "y": -225.171631,
+        "z": 686.7717
+      },
+      "rotation": {
+        "x": -0.0130647207,
+        "y": -0.497331828,
+        "z": 0.022780044,
+        "w": 0.8671629
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_deskmonitor1",
+      "id": "fd1cdce9-06a3-4fc5-9231-b80dd0b34407",
+      "position": {
+        "x": -1261.48071,
+        "y": -232.606476,
+        "z": 708.7476
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.18074131,
+        "z": 0.0,
+        "w": 0.9835307
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_keyboard",
+      "id": "58156b91-cae5-44bd-8b89-dbe6609ff2b6",
+      "position": {
+        "x": -1260.42371,
+        "y": -232.606476,
+        "z": 709.1878
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.5401874,
+        "z": 0.0,
+        "w": 0.8415448
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_mouse",
+      "id": "6be63671-40de-42d7-8d1b-2e77128354be",
+      "position": {
+        "x": -1260.306,
+        "y": -232.606476,
+        "z": 709.3727
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "709aea85-85a2-4b9e-8773-40e13e801aa7",
+      "position": {
+        "x": -1260.72632,
+        "y": -232.6012,
+        "z": 708.8747
+      },
+      "rotation": {
+        "x": 0.008660231,
+        "y": 0.0,
+        "z": 0.0235515777,
+        "w": 0.9996851
+      },
+      "scale": {
+        "x": 0.2647543,
+        "y": 0.2647543,
+        "z": 0.264754266
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight2Low",
+      "id": "eadea68d-e1dd-48f9-9a35-700251858d55",
+      "position": {
+        "x": -1260.1167,
+        "y": -231.658966,
+        "z": 708.510742
+      },
+      "rotation": {
+        "x": -0.304208964,
+        "y": 0.0,
+        "z": -0.6383236,
+        "w": 0.707106769
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "b4ec5044-5519-4743-b61b-92a8b6fe4a32",
+      "id": "054b57fc-93d9-4243-b28b-012fc94e7b95",
+      "position": {
+        "x": -1257.17847,
+        "y": -231.330261,
+        "z": 706.4933
+      },
+      "rotation": {
+        "x": -0.638323545,
+        "y": 0.0,
+        "z": 0.304208934,
+        "w": 0.7071068
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_paper_pile_019",
+      "id": "2b2c90e2-1430-42dd-9c89-db99dcc4246f",
+      "position": {
+        "x": -1252.84106,
+        "y": -232.232086,
+        "z": 705.7232
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_paper_pile_019",
+      "id": "ebaccbb8-af74-4fd3-b339-0cd5c9fdd784",
+      "position": {
+        "x": -1250.74255,
+        "y": -232.198669,
+        "z": 707.7479
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.5564956,
+        "z": 0.0,
+        "w": 0.830850542
+      },
+      "scale": {
+        "x": 1.26469874,
+        "y": 1.26469874,
+        "z": 1.26469874
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_paper_pile_019",
+      "id": "fcc9e089-76e2-40ed-80f8-f2c0610cbbf2",
+      "position": {
+        "x": -1254.2605,
+        "y": -232.232086,
+        "z": 710.4573
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "FleshMass",
+      "id": "53139a75-714e-4137-a309-26bfdb1d45c4",
+      "position": {
+        "x": -1252.2146,
+        "y": -229.845062,
+        "z": 706.388855
+      },
+      "rotation": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 0.121356964,
+        "y": 0.121356964,
+        "z": 0.121356964
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight1Low",
+      "id": "107c0a72-3caf-4b10-8643-f2ef0ae8dd28",
+      "position": {
+        "x": -1251.8175,
+        "y": -231.230621,
+        "z": 705.9401
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "MutantDiver3Small",
+      "id": "e6a23668-acc7-46a2-b0fb-6106cd9ffeb8",
+      "position": {
+        "x": -1247.62427,
+        "y": -224.618591,
+        "z": 707.188965
+      },
+      "rotation": {
+        "x": 0.207230926,
+        "y": 0.8738611,
+        "z": -0.1510065,
+        "w": -0.413060844
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "MimicPeeper",
+      "id": "aa0edaa7-35b6-4358-af29-13aa5ba73c2a",
+      "position": {
+        "x": -1260.05811,
+        "y": -234.766876,
+        "z": 691.818237
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "MimicPeeper",
+      "id": "2f5d3bfd-4be2-4e56-8fef-116e355d3933",
+      "position": {
+        "x": -1280.84814,
+        "y": -232.118744,
+        "z": 730.8982
+      },
+      "rotation": {
+        "x": -0.00456977868,
+        "y": 0.9847167,
+        "z": -0.170890436,
+        "w": -0.03329619
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "MimicPeeper",
+      "id": "76c27f4c-d75a-4255-992d-083aa42ea9da",
+      "position": {
+        "x": -1238.51929,
+        "y": -235.2366,
+        "z": 713.8277
+      },
+      "rotation": {
+        "x": 0.6874071,
+        "y": 0.0,
+        "z": -0.165745512,
+        "w": 0.7071068
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_deskmonitor1",
+      "id": "1df6b686-d1f1-4e20-8241-46245b9fc2df",
+      "position": {
+        "x": -1234.212,
+        "y": -235.755585,
+        "z": 719.4607
+      },
+      "rotation": {
+        "x": 0.522287548,
+        "y": 0.484395832,
+        "z": 0.5145897,
+        "w": 0.4772565
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "PlagueBladderFish",
+      "id": "0d165cbe-be39-491e-af04-e25864d2cf20",
+      "position": {
+        "x": -1259.35046,
+        "y": -235.1435,
+        "z": 696.686462
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "PlagueBladderFish",
+      "id": "5dca896c-2d13-4877-bde2-efee6f9c6fe4",
+      "position": {
+        "x": -1255.13623,
+        "y": -234.64502,
+        "z": 698.3989
+      },
+      "rotation": {
+        "x": -0.0425095372,
+        "y": -0.134283185,
+        "z": -0.00443855254,
+        "w": -0.9900209
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_mouse",
+      "id": "9bf1c5b3-c276-4d71-a7cc-0ca58aa2749b",
+      "position": {
+        "x": -1239.12939,
+        "y": -232.197662,
+        "z": 707.61554
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.377514154,
+        "z": 0.0,
+        "w": 0.9260038
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_mouse",
+      "id": "c66392bc-7235-4760-9555-3e85aa128507",
+      "position": {
+        "x": -1239.3053,
+        "y": -232.197662,
+        "z": 708.0839
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9828511,
+        "z": 0.0,
+        "w": 0.184401229
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_mouse",
+      "id": "4c804f24-dd35-4ec1-be03-fee2e22776f2",
+      "position": {
+        "x": -1239.9502,
+        "y": -232.197662,
+        "z": 707.9012
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.3138766,
+        "z": 0.0,
+        "w": 0.9494638
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_mouse",
+      "id": "47983df0-b0bb-4338-8fc2-187f3f2f8d74",
+      "position": {
+        "x": -1240.26355,
+        "y": -232.161743,
+        "z": 716.4597
+      },
+      "rotation": {
+        "x": 0.991460264,
+        "y": -0.00701277331,
+        "z": 0.060218323,
+        "w": 0.115461074
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "8029a9ce-ab75-46d0-a8ab-63138f6f83e4",
+      "id": "fd309d41-31ba-4514-ad1f-5f8eaee98bf1",
+      "position": {
+        "x": -1256.29858,
+        "y": -225.232086,
+        "z": 717.663452
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "bca9b19c-616d-4948-8742-9bb6f4296dc3",
+      "id": "3fd45ac4-d726-450c-9660-0be123305a11",
+      "position": {
+        "x": -1247.25537,
+        "y": -225.211639,
+        "z": 714.4941
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.9672343,
+        "z": 0.0,
+        "w": 0.2538855
+      },
+      "scale": {
+        "x": 0.7899018,
+        "y": 0.7899018,
+        "z": 0.7899018
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_oxygentankyellow",
+      "id": "46421717-cce0-4be4-b2d0-4a521c66f192",
+      "position": {
+        "x": -1248.092,
+        "y": -225.198669,
+        "z": 714.6046
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_oxygentankyellow",
+      "id": "d322db6b-f267-499e-ab74-7819dd098496",
+      "position": {
+        "x": -1248.66577,
+        "y": -225.198669,
+        "z": 715.008057
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.503424644,
+        "z": 0.0,
+        "w": 0.8640391
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "FleshProp3",
+      "id": "dd63f03d-8e39-43db-878e-3e541e841f92",
+      "position": {
+        "x": -1228.03467,
+        "y": -237.782837,
+        "z": 703.133
+      },
+      "rotation": {
+        "x": 0.7002989,
+        "y": 0.2129169,
+        "z": -0.0978850052,
+        "w": 0.6742895
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "FleshProp3",
+      "id": "15f0565a-f922-4274-9e4a-9c2cfb258eff",
+      "position": {
+        "x": -1233.24048,
+        "y": -239.603363,
+        "z": 692.2513
+      },
+      "rotation": {
+        "x": -0.190839455,
+        "y": 0.706634641,
+        "z": -0.6770288,
+        "w": -0.0766802654
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "Dangler",
+      "id": "01719ea3-a8c9-4290-bc16-d967c108d3ff",
+      "position": {
+        "x": -1271.44434,
+        "y": -240.729065,
+        "z": 692.524963
+      },
+      "rotation": {
+        "x": 0.4512538,
+        "y": -0.432585716,
+        "z": -0.5382691,
+        "w": 0.565248668
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "OrgansProp3",
+      "id": "f58c5382-abc3-43ef-9f3f-9f6136a26644",
+      "position": {
+        "x": -1248.51489,
+        "y": -235.698669,
+        "z": 708.4307
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 0.2991053,
+        "y": 0.2991053,
+        "z": 0.2991053
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "OrgansProp3",
+      "id": "38ccb4b8-775e-4b3a-8a9b-1b8beb00307b",
+      "position": {
+        "x": -1269.32385,
+        "y": -237.276917,
+        "z": 725.462769
+      },
+      "rotation": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 0.348328173,
+        "y": 0.348328173,
+        "z": 0.348328173
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "OrgansProp3",
+      "id": "e955fa23-5258-4038-9186-14cda6ac01ad",
+      "position": {
+        "x": -1259.14746,
+        "y": -237.2981,
+        "z": 728.163
+      },
+      "rotation": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 0.496499836,
+        "y": 0.496499836,
+        "z": 0.496499836
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "OrgansProp3",
+      "id": "892ffa5c-495c-489b-b720-3648bc961d1b",
+      "position": {
+        "x": -1260.53735,
+        "y": -248.707855,
+        "z": 712.8346
+      },
+      "rotation": {
+        "x": -0.0103494152,
+        "y": 0.0,
+        "z": 0.06485791,
+        "w": 0.9978409
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "GorePile1",
+      "id": "a689ed6f-109b-42c9-9fdc-e4c8dc063986",
+      "position": {
+        "x": -1261.68823,
+        "y": -249.6435,
+        "z": 714.1211
+      },
+      "rotation": {
+        "x": -0.08720777,
+        "y": 0.009609569,
+        "z": 0.0972566,
+        "w": 0.991384745
+      },
+      "scale": {
+        "x": 2.30928278,
+        "y": 2.30928278,
+        "z": 2.30928278
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_server",
+      "id": "6dc085c7-d365-4891-b911-21f0bdebe6ad",
+      "position": {
+        "x": -1271.60449,
+        "y": -235.5857,
+        "z": 697.339
+      },
+      "rotation": {
+        "x": -0.601479948,
+        "y": -0.366486251,
+        "z": -0.360458046,
+        "w": 0.6115389
+      },
+      "scale": {
+        "x": 0.7337672,
+        "y": 0.7337672,
+        "z": 0.7337673
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "bc70e8c8-f750-4c8e-81c1-4884fe1af34e",
+      "id": "7be630a4-9b12-482d-8bf1-32d66037e5f8",
+      "position": {
+        "x": -1249.487,
+        "y": -225.5521,
+        "z": 701.9043
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.434801131,
+        "z": 0.0,
+        "w": 0.9005265
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "bc70e8c8-f750-4c8e-81c1-4884fe1af34e",
+      "id": "7a37db8a-2b1d-4563-bb25-b5b53ab82315",
+      "position": {
+        "x": -1270.44434,
+        "y": -228.697662,
+        "z": 711.5604
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.6950648,
+        "z": 0.0,
+        "w": 0.7189472
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "15a3e67b-0c76-4e8d-889e-66bc54213dac",
+      "id": "edc06c6b-7885-4548-a059-033b1fcf6d44",
+      "position": {
+        "x": -1273.99292,
+        "y": -235.697662,
+        "z": 697.864868
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.137937263,
+        "z": 0.0,
+        "w": 0.990441
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "f7fb4077-b4d7-443c-b367-349cc1d39cc8",
+      "id": "88d48a6e-4c61-44c1-a1ba-81c7c2546f3f",
+      "position": {
+        "x": -1262.5791,
+        "y": -232.575287,
+        "z": 707.7848
+      },
+      "rotation": {
+        "x": -0.0242429655,
+        "y": -0.02663998,
+        "z": -0.7391173,
+        "w": 0.672613
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "30373750-1292-4034-9797-387cf576d150",
+      "id": "7a91e87e-e522-49cb-9dd1-572b16710c81",
+      "position": {
+        "x": -1262.14172,
+        "y": -232.606476,
+        "z": 710.44165
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.372154921,
+        "z": 0.0,
+        "w": 0.9281707
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "cb2e9dc9-cfdc-48e1-ac8e-997d354d759b",
+      "id": "960f51d3-eca3-4925-b4f7-1b06259ac3b1",
+      "position": {
+        "x": -1247.2428,
+        "y": -232.171478,
+        "z": 702.268555
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.5518012,
+        "z": 0.0,
+        "w": 0.8339757
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "f5b6ebed-9ad9-4e46-b0b4-0f8d6467e091",
+      "id": "9bd2fa3b-5e69-47e7-9ecf-95f2e94723d0",
+      "position": {
+        "x": -1266.39941,
+        "y": -235.596924,
+        "z": 704.8933
+      },
+      "rotation": {
+        "x": -0.260235548,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.9655452
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "15a3e67b-0c76-4e8d-889e-66bc54213dac",
+      "id": "ce357a92-067d-4bc4-8349-a898c735989f",
+      "position": {
+        "x": -1247.1665,
+        "y": -232.671112,
+        "z": 721.660461
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.989147961,
+        "z": 0.0,
+        "w": -0.146923289
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "580154dd-b2a3-4da1-be14-9a22e20385c8",
+      "id": "02e5d99d-4720-4c75-82c0-f1dec66c5edc",
+      "position": {
+        "x": -1244.45874,
+        "y": -232.671112,
+        "z": 714.9081
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.19577153,
+        "z": 0.0,
+        "w": 0.9806496
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight1Low",
+      "id": "e8af7036-ce9e-49c5-9615-b23899026867",
+      "position": {
+        "x": -1238.04932,
+        "y": -230.814087,
+        "z": 725.5175
+      },
+      "rotation": {
+        "x": -0.5771798,
+        "y": 0.0,
+        "z": 0.408489317,
+        "w": 0.7071068
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "f9f01e62-2983-4ebd-a67e-a904033b4a97",
+      "id": "30983f44-7ae8-47e8-b760-b01c2882ec80",
+      "position": {
+        "x": -1268.21045,
+        "y": -235.138733,
+        "z": 726.1605
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "SkeletonCorpse",
+      "id": "10e885d8-d53a-4cef-9e33-12bfa35a8883",
+      "position": {
+        "x": -1266.05969,
+        "y": -239.531464,
+        "z": 723.445557
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "SkeletonCorpse",
+      "id": "eafe51c5-3de3-46ec-82b0-62abe1276089",
+      "position": {
+        "x": -1264.94153,
+        "y": -240.347427,
+        "z": 725.9982
+      },
+      "rotation": {
+        "x": 0.0103700683,
+        "y": 0.0,
+        "z": -0.0889994,
+        "w": 0.9959777
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "MazeBaseBiomeVolume",
+      "id": "2048d392-d7b2-4f22-b95d-878fa240f895",
+      "position": {
+        "x": -1253.56323,
+        "y": -231.725525,
+        "z": 709.3806
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.196588576,
+        "z": 0.0,
+        "w": 0.9804861
+      },
+      "scale": {
+        "x": 70.0,
+        "y": 70.0,
+        "z": 70.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "PlagueResource",
+      "id": "bc51e256-e210-45ce-b3a7-7b48db53dd78",
+      "position": {
+        "x": -1255.29968,
+        "y": -229.973587,
+        "z": 721.0485
+      },
+      "rotation": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "PlagueResource",
+      "id": "21f8cb03-77e4-4ed1-bfbb-28c965c57cc5",
+      "position": {
+        "x": -1234.67432,
+        "y": -230.983017,
+        "z": 720.8296
+      },
+      "rotation": {
+        "x": -0.304208964,
+        "y": 0.0,
+        "z": -0.6383236,
+        "w": 0.707106769
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "PlagueResource",
+      "id": "fc719253-9298-4537-9c64-7c4c822ecd89",
+      "position": {
+        "x": -1257.92688,
+        "y": -230.0741,
+        "z": 701.560547
+      },
+      "rotation": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "bc70e8c8-f750-4c8e-81c1-4884fe1af34e",
+      "id": "893c3bdc-43d8-44a8-8552-4e6223e6e023",
+      "position": {
+        "x": -1252.51343,
+        "y": -232.232086,
+        "z": 711.0461
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "PlagueResource",
+      "id": "e823e5d6-a117-4938-87db-b9ca31f2ec99",
+      "position": {
+        "x": -1259.10681,
+        "y": -234.3301,
+        "z": 713.1888
+      },
+      "rotation": {
+        "x": 0.196989968,
+        "y": 0.0,
+        "z": -0.6791134,
+        "w": 0.707106769
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight1MediumBright",
+      "id": "a3bf1238-b93b-420e-9880-9928a7b54f9e",
+      "position": {
+        "x": -1227.719,
+        "y": -234.344437,
+        "z": 696.7087
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "286b44fc-8d89-4c2f-8154-2400624ad259",
+      "id": "607ebe1d-cf1f-4218-9f7b-228bf2ec3c9d",
+      "position": {
+        "x": -1240.02881,
+        "y": -235.219559,
+        "z": 697.5475
+      },
+      "rotation": {
+        "x": -0.665598631,
+        "y": 0.316666424,
+        "z": -0.374825269,
+        "w": 0.562322736
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "Dangler",
+      "id": "fb85218c-efdf-4d55-9241-4392b19600a6",
+      "position": {
+        "x": -1262.90942,
+        "y": -233.900879,
+        "z": 729.128967
+      },
+      "rotation": {
+        "x": 0.08787657,
+        "y": 0.182271317,
+        "z": 0.0588318072,
+        "w": 0.9775447
+      },
+      "scale": {
+        "x": 0.8232738,
+        "y": 0.8232738,
+        "z": 0.8232738
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight1LowBright",
+      "id": "146443ef-2765-4769-b271-be7c18754535",
+      "position": {
+        "x": -1245.15894,
+        "y": -233.928986,
+        "z": 718.0491
+      },
+      "rotation": {
+        "x": 0.304208964,
+        "y": 0.0,
+        "z": 0.6383236,
+        "w": 0.707106769
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "Dangler",
+      "id": "bff4230b-c81d-44ce-8e62-fc971bb5f85d",
+      "position": {
+        "x": -1265.5835,
+        "y": -233.900879,
+        "z": 719.078857
+      },
+      "rotation": {
+        "x": 0.09297585,
+        "y": 0.272559345,
+        "z": 0.05038815,
+        "w": 0.956309557
+      },
+      "scale": {
+        "x": 0.8232738,
+        "y": 0.8232737,
+        "z": 0.8232738
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "FleshProp3",
+      "id": "9920334f-c013-4dc5-96b9-5d0f77cec806",
+      "position": {
+        "x": -1271.39856,
+        "y": -235.924042,
+        "z": 719.2849
+      },
+      "rotation": {
+        "x": 0.031255696,
+        "y": 0.25783518,
+        "z": 0.0214389265,
+        "w": 0.9654453
+      },
+      "scale": {
+        "x": 0.240529984,
+        "y": 0.240529984,
+        "z": 0.240529984
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "FleshProp5",
+      "id": "3d17a8b7-9513-4946-9641-a9c412708688",
+      "position": {
+        "x": -1261.336,
+        "y": -234.011612,
+        "z": 731.121155
+      },
+      "rotation": {
+        "x": 0.9627252,
+        "y": 0.0236691944,
+        "z": -0.2694433,
+        "w": -0.0005112188
+      },
+      "scale": {
+        "x": 0.3599272,
+        "y": 0.287835926,
+        "z": 0.175219908
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "FleshProp5",
+      "id": "a9691bc6-96a6-4f0a-8ea7-15640ca09f7a",
+      "position": {
+        "x": -1263.62427,
+        "y": -235.140869,
+        "z": 732.2498
+      },
+      "rotation": {
+        "x": -0.0187961441,
+        "y": -0.9727939,
+        "z": -0.0285471864,
+        "w": 0.229137391
+      },
+      "scale": {
+        "x": 0.3310763,
+        "y": 0.264763683,
+        "z": 0.161174715
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "FleshProp3",
+      "id": "47c30bc8-b676-4ca5-8b22-eddcc066ecb7",
+      "position": {
+        "x": -1259.41162,
+        "y": -235.924042,
+        "z": 730.014038
+      },
+      "rotation": {
+        "x": -0.0173544,
+        "y": -0.925538361,
+        "z": 0.0336952731,
+        "w": 0.376752257
+      },
+      "scale": {
+        "x": 0.240529984,
+        "y": 0.24053,
+        "z": 0.24053
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "FleshProp3",
+      "id": "a74efdf9-f920-42a1-a59f-290f223f38bb",
+      "position": {
+        "x": -1268.66162,
+        "y": -235.924042,
+        "z": 729.9528
+      },
+      "rotation": {
+        "x": -0.0373669639,
+        "y": -0.8568791,
+        "z": 0.006344852,
+        "w": -0.5141223
+      },
+      "scale": {
+        "x": 0.240529984,
+        "y": 0.240530014,
+        "z": 0.240530014
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "GorePile1",
+      "id": "3a1b7e95-3d40-489a-8026-f56d3ffcf18f",
+      "position": {
+        "x": -1253.73657,
+        "y": -235.789734,
+        "z": 722.7017
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "GorePile2",
+      "id": "5df16e1b-c6ca-4fe0-9d9d-af5b7698c3ed",
+      "position": {
+        "x": -1255.34253,
+        "y": -235.746841,
+        "z": 722.608032
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.9193463,
+        "z": 0.0,
+        "w": 0.393449426
+      },
+      "scale": {
+        "x": 0.7487328,
+        "y": 0.7487328,
+        "z": 0.7487328
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedReaperSkeleton",
+      "id": "bb63ab14-a38f-440f-814c-e372ca60dd60",
+      "position": {
+        "x": -1250.92529,
+        "y": -253.576813,
+        "z": 774.014465
+      },
+      "rotation": {
+        "x": -0.0433114767,
+        "y": 0.9532717,
+        "z": 0.162067354,
+        "w": 0.2512598
+      },
+      "scale": {
+        "x": 0.442807019,
+        "y": 0.442807019,
+        "z": 0.442807078
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "2de0fc33-0386-4b55-84d4-6ad6bffaf74f",
+      "id": "1eacb317-efc1-4c13-bae5-b55aaabc13d2",
+      "position": {
+        "x": -1244.258,
+        "y": -234.218,
+        "z": 714.1197
+      },
+      "rotation": {
+        "x": 8.226278E-05,
+        "y": -0.169572234,
+        "z": -0.00152139354,
+        "w": 0.9855166
+      },
+      "scale": {
+        "x": 0.8945726,
+        "y": 0.8945726,
+        "z": 0.8945726
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "PlagueResource",
+      "id": "42e77321-4e07-49e9-9fcb-92f7d5a230e7",
+      "position": {
+        "x": -1245.63782,
+        "y": -230.091034,
+        "z": 718.2196
+      },
+      "rotation": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 0.8264778,
+        "y": 0.8264778,
+        "z": 0.8264778
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "df3d4f5e-ddbb-4f3c-8e46-ae7ce85064ef",
+      "position": {
+        "x": -1245.462,
+        "y": -229.715073,
+        "z": 718.9845
+      },
+      "rotation": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "06937d7c-1543-4962-894b-b7fed0a26ba8",
+      "position": {
+        "x": -1246.15955,
+        "y": -229.866821,
+        "z": 717.69635
+      },
+      "rotation": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 0.759937167,
+        "y": 0.759937167,
+        "z": 0.759937167
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "b0ae80b7-47d2-4636-a1c3-902fc5addeb0",
+      "position": {
+        "x": -1246.57043,
+        "y": -229.715073,
+        "z": 718.645752
+      },
+      "rotation": {
+        "x": 0.866271,
+        "y": 0.0,
+        "z": 0.499574363,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 1.12860358,
+        "y": 1.12860358,
+        "z": 1.12860358
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "2f5f6f1f-0e5d-4c45-b96d-56aa1c3b15d3",
+      "position": {
+        "x": -1245.00537,
+        "y": -229.715073,
+        "z": 717.8485
+      },
+      "rotation": {
+        "x": 0.718458354,
+        "y": 0.0,
+        "z": 0.69557,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 0.787219,
+        "y": 0.787219,
+        "z": 0.787219
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "4c6f75fe-eba9-442e-aa7b-bd7974894ba5",
+      "position": {
+        "x": -1245.85742,
+        "y": -232.609528,
+        "z": 718.4413
+      },
+      "rotation": {
+        "x": 0.999623954,
+        "y": 0.0,
+        "z": 0.0,
+        "w": -0.027421847
+      },
+      "scale": {
+        "x": 0.6921086,
+        "y": 0.6921086,
+        "z": 0.6921086
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight1Low",
+      "id": "964a08ea-834c-46c8-b890-b4ef90a6847a",
+      "position": {
+        "x": -1243.34753,
+        "y": -235.126678,
+        "z": 723.805359
+      },
+      "rotation": {
+        "x": -0.236254767,
+        "y": 0.0,
+        "z": 0.6664711,
+        "w": 0.707106769
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "FleshProp4",
+      "id": "e12fb055-5634-4cd4-b8ae-85d930e5193d",
+      "position": {
+        "x": -1243.05286,
+        "y": -234.56842,
+        "z": 723.6214
+      },
+      "rotation": {
+        "x": -0.5707159,
+        "y": 0.0,
+        "z": -0.251777232,
+        "w": 0.7815956
+      },
+      "scale": {
+        "x": 0.449667156,
+        "y": 0.449667156,
+        "z": 0.449667156
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight1Low",
+      "id": "a91c18fb-3a7c-4cef-a7ad-39fa79781d63",
+      "position": {
+        "x": -1251.63184,
+        "y": -234.199051,
+        "z": 721.2255
+      },
+      "rotation": {
+        "x": -0.236254767,
+        "y": 0.0,
+        "z": 0.6664711,
+        "w": 0.707106769
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "Veins1Aurora",
+      "id": "4e6b549b-317e-443d-afe6-64a3f79b6095",
+      "position": {
+        "x": -1241.94531,
+        "y": -235.697662,
+        "z": 726.5596
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight1Low",
+      "id": "2151a14f-9950-408c-b51b-ded56b700e8d",
+      "position": {
+        "x": -1249.44177,
+        "y": -234.199051,
+        "z": 709.096252
+      },
+      "rotation": {
+        "x": -0.236254767,
+        "y": 0.0,
+        "z": 0.6664711,
+        "w": 0.707106769
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "Veins1Aurora",
+      "id": "c8ad99ca-4b01-4826-91fc-c39355f4b681",
+      "position": {
+        "x": -1269.84338,
+        "y": -235.698883,
+        "z": 702.3
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.266763628,
+        "z": 0.0,
+        "w": 0.963762
+      },
+      "scale": {
+        "x": 1.376772,
+        "y": 1.376772,
+        "z": 1.37677217
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "FleshWall",
+      "id": "b92d777d-e957-482c-8be0-3e77f8dd0cd6",
+      "position": {
+        "x": -1264.241,
+        "y": -234.81395,
+        "z": 700.6366
+      },
+      "rotation": {
+        "x": -0.485086381,
+        "y": -0.36339885,
+        "z": 0.7633706,
+        "w": -0.223378554
+      },
+      "scale": {
+        "x": 0.150549561,
+        "y": 0.194325477,
+        "z": 0.194325477
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "FleshWall",
+      "id": "5abcedbd-5bba-4d10-b538-0d5ddc840784",
+      "position": {
+        "x": -1266.19348,
+        "y": -234.789536,
+        "z": 701.5658
+      },
+      "rotation": {
+        "x": -0.533662,
+        "y": 0.0213400144,
+        "z": 0.845185161,
+        "w": 0.020288527
+      },
+      "scale": {
+        "x": 0.182392582,
+        "y": 0.252964824,
+        "z": 0.252964765
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "FleshWall",
+      "id": "70f1b12e-720d-43a1-b7c9-d8f11b9dcf1c",
+      "position": {
+        "x": -1268.11426,
+        "y": -234.679352,
+        "z": 702.481
+      },
+      "rotation": {
+        "x": -0.03241839,
+        "y": -0.844481349,
+        "z": 0.04055343,
+        "w": -0.5330627
+      },
+      "scale": {
+        "x": 0.152666837,
+        "y": 0.195482954,
+        "z": 0.22527805
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight1Low",
+      "id": "52a68520-5896-42d6-8488-ffbbba809f34",
+      "position": {
+        "x": -1268.6947,
+        "y": -234.583252,
+        "z": 701.205566
+      },
+      "rotation": {
+        "x": 0.6383236,
+        "y": 0.0,
+        "z": -0.304208964,
+        "w": 0.707106769
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight1Low",
+      "id": "68707bd7-c4fb-46dc-93aa-887dca9d63e1",
+      "position": {
+        "x": -1261.67114,
+        "y": -234.583252,
+        "z": 697.827454
+      },
+      "rotation": {
+        "x": 0.6383236,
+        "y": 0.0,
+        "z": -0.304208964,
+        "w": 0.707106769
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "FleshTentacle",
+      "id": "cf5aa7da-f9e1-4245-8019-afa4860f3891",
+      "position": {
+        "x": -1269.16089,
+        "y": -234.004333,
+        "z": 712.6126
+      },
+      "rotation": {
+        "x": 0.304208964,
+        "y": 0.0,
+        "z": 0.6383236,
+        "w": 0.707106769
+      },
+      "scale": {
+        "x": 0.4399967,
+        "y": 0.4399967,
+        "z": 0.4399967
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight1Low",
+      "id": "ed21e80a-0422-4a93-8624-9984ab5ef1fb",
+      "position": {
+        "x": -1272.51331,
+        "y": -234.583252,
+        "z": 708.4936
+      },
+      "rotation": {
+        "x": 0.6383236,
+        "y": 0.0,
+        "z": -0.304208964,
+        "w": 0.707106769
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "GorePile3",
+      "id": "6390f43b-b6dc-4f66-a539-cba14f197327",
+      "position": {
+        "x": -1272.46338,
+        "y": -235.788681,
+        "z": 708.493347
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.17913532,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight1Low",
+      "id": "74e23817-46d3-48f6-a2e3-12a0f37a0fd3",
+      "position": {
+        "x": -1265.544,
+        "y": -234.583252,
+        "z": 705.752136
+      },
+      "rotation": {
+        "x": 0.6383236,
+        "y": 0.0,
+        "z": -0.304208964,
+        "w": 0.707106769
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedSeaTreaderSkeleton_head",
+      "id": "5c13f16a-a707-4c60-adb3-a462c68cdc68",
+      "position": {
+        "x": -1239.81531,
+        "y": -234.0604,
+        "z": 693.295654
+      },
+      "rotation": {
+        "x": -0.6698967,
+        "y": -0.384594977,
+        "z": -0.3963217,
+        "w": 0.4962401
+      },
+      "scale": {
+        "x": 39.18792,
+        "y": 39.1879272,
+        "z": 39.18792
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectionSamplerFragment",
+      "id": "876be75f-9743-47ad-a7e2-cbf2c8869aa9",
+      "position": {
+        "x": -1220.57251,
+        "y": -235.138489,
+        "z": 701.1844
+      },
+      "rotation": {
+        "x": -0.5851176,
+        "y": -0.397035927,
+        "z": -0.3970358,
+        "w": 0.5851176
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "adcace2c-509e-429e-9d24-9760a2d58ff4",
+      "id": "7c619e66-8db0-475c-a3eb-3947e46cb72b",
+      "position": {
+        "x": -1229.42517,
+        "y": -236.0521,
+        "z": 683.4035
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.194749981,
+        "z": 0.0,
+        "w": 0.980852962
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "cc0bc831-9cc1-4dac-8285-e0dc8ebb2dd9",
+      "id": "34dd45a2-3cde-4fb1-94e3-9a75cc941f03",
+      "position": {
+        "x": -1226.09192,
+        "y": -235.80928,
+        "z": 691.332336
+      },
+      "rotation": {
+        "x": 0.421111733,
+        "y": -0.5859547,
+        "z": -0.469786346,
+        "w": 0.5085497
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "4f045c69-1539-4c53-b157-767df47c1aa6",
+      "id": "35f3293b-3bcf-49c8-8314-fc6d2f034863",
+      "position": {
+        "x": -1231.5675,
+        "y": -234.6956,
+        "z": 683.2224
+      },
+      "rotation": {
+        "x": 0.002689058,
+        "y": 0.22046867,
+        "z": 0.007288566,
+        "w": 0.975363135
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "76470f15-8918-4194-8191-4a40f1f3e32c",
+      "id": "a5dc325e-6220-4fd3-820e-83d301f86001",
+      "position": {
+        "x": -1239.26953,
+        "y": -235.742554,
+        "z": 681.4584
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.181374162,
+        "z": 0.0,
+        "w": 0.9834142
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "677db3b4-2e53-40bb-a422-1ea80d61cae7",
+      "id": "d2a4de93-95c2-4f15-9ae0-4f08326d5454",
+      "position": {
+        "x": -1239.25623,
+        "y": -235.7395,
+        "z": 682.0955
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.320602119,
+        "z": 0.0,
+        "w": 0.947214
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "4605151e-dea4-4ba7-96bf-2f88b3b41bdb",
+      "id": "fbac7b1d-fdd8-49e9-8241-c5cfb0aa88a9",
+      "position": {
+        "x": -1239.78027,
+        "y": -235.715714,
+        "z": 681.897766
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.617639661,
+        "z": 0.0,
+        "w": 0.7864613
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "Veins1Aurora",
+      "id": "85a816ed-d7b1-4c62-8103-b028c2dcccf1",
+      "position": {
+        "x": -1233.9231,
+        "y": -234.687225,
+        "z": 707.063049
+      },
+      "rotation": {
+        "x": 0.3204655,
+        "y": 0.0,
+        "z": 0.6285075,
+        "w": 0.7087173
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "79473a2c-0dc6-4131-bb1a-356e63a03ee7",
+      "id": "5c232695-d07c-4c4d-90f7-7eebe4839ed7",
+      "position": {
+        "x": -1229.40027,
+        "y": -236.041,
+        "z": 686.531433
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.54446,
+        "z": 0.0,
+        "w": 0.83878684
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "c09cc7c0-b5be-4c94-98a2-6b82d04d9f4b",
+      "position": {
+        "x": -1229.51489,
+        "y": -236.338333,
+        "z": 686.658447
+      },
+      "rotation": {
+        "x": 0.0012702588,
+        "y": -0.8824577,
+        "z": -0.0006771051,
+        "w": 0.470389664
+      },
+      "scale": {
+        "x": 1.26527977,
+        "y": 1.26527977,
+        "z": 1.26527977
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "b13d448a-f9eb-4f11-a7c5-e6874329af12",
+      "position": {
+        "x": -1229.36572,
+        "y": -236.338333,
+        "z": 686.196838
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.26527977,
+        "y": 1.26527977,
+        "z": 1.26527977
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "24dbed34-44cd-4f19-8941-20ccc632338f",
+      "position": {
+        "x": -1228.99915,
+        "y": -236.338333,
+        "z": 686.630066
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.8239031,
+        "z": 0.0,
+        "w": 0.5667307
+      },
+      "scale": {
+        "x": 1.26527977,
+        "y": 1.26527977,
+        "z": 1.26527977
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "1df363ee-d452-427f-b4ce-8a994c5b61fb",
+      "position": {
+        "x": -1229.29846,
+        "y": -236.338333,
+        "z": 687.303467
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7346146,
+        "z": 0.0,
+        "w": 0.6784846
+      },
+      "scale": {
+        "x": 1.26527977,
+        "y": 1.26527977,
+        "z": 1.26527977
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "fac54e11-f740-49ff-8649-4aac65f5a899",
+      "position": {
+        "x": -1230.03943,
+        "y": -236.356735,
+        "z": 686.7404
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.5548117,
+        "z": 0.0,
+        "w": 0.831975937
+      },
+      "scale": {
+        "x": 1.26527977,
+        "y": 1.26527977,
+        "z": 1.26527977
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "c0763b51-7c9d-443b-ab47-70aa358fb26b",
+      "position": {
+        "x": -1229.97607,
+        "y": -236.338333,
+        "z": 686.199463
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.761460841,
+        "z": 0.0,
+        "w": 0.648210943
+      },
+      "scale": {
+        "x": 1.26527977,
+        "y": 1.26527977,
+        "z": 1.26527977
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_storageboxf",
+      "id": "26bdfcd6-94a5-4dbd-8057-a80edf5c3713",
+      "position": {
+        "x": -1230.76147,
+        "y": -236.039108,
+        "z": 698.361145
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.5530088,
+        "z": 0.0,
+        "w": 0.8331755
+      },
+      "scale": {
+        "x": 1.68765867,
+        "y": 1.68765855,
+        "z": 1.68765867
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "90148ef8-fda4-4a95-b2bc-d570543a1ecf",
+      "id": "efa61edf-f09c-4200-a43a-2fb52e2e0f68",
+      "position": {
+        "x": -1284.1604,
+        "y": -235.247238,
+        "z": 709.394165
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.6201155,
+        "w": 0.7845105
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueSample",
+      "id": "4346c049-b6f9-4d84-91ef-cd0a4291e998",
+      "position": {
+        "x": -1282.5863,
+        "y": -235.6439,
+        "z": 709.479858
+      },
+      "rotation": {
+        "x": 0.7127347,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.7014337
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "b65b2a26-34fa-42b0-8158-529b7a491302",
+      "id": "fb1c0884-413f-4d82-8540-b2113d6fe221",
+      "position": {
+        "x": -1221.59229,
+        "y": -236.0429,
+        "z": 705.6032
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.256724775,
+        "z": 0.0,
+        "w": 0.966484547
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "FleshMass",
+      "id": "a0831ff5-91a6-4d62-8d25-2040df9b6257",
+      "position": {
+        "x": -1238.16907,
+        "y": -235.235641,
+        "z": 711.8654
+      },
+      "rotation": {
+        "x": -0.638323545,
+        "y": 0.0,
+        "z": 0.304208934,
+        "w": 0.7071068
+      },
+      "scale": {
+        "x": 0.202771589,
+        "y": 0.202771589,
+        "z": 0.202771589
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "bc70e8c8-f750-4c8e-81c1-4884fe1af34e",
+      "id": "6bae3e63-c1e5-448f-8407-09d639f881af",
+      "position": {
+        "x": -1258.08948,
+        "y": -235.69632,
+        "z": 691.5881
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight1Low",
+      "id": "aaac961d-94b9-42f5-9c57-049b931d7a52",
+      "position": {
+        "x": -1255.69165,
+        "y": -231.231369,
+        "z": 720.177
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "OrgansProp3",
+      "id": "76eba44f-d825-4c73-a022-33b41257a964",
+      "position": {
+        "x": -1239.60364,
+        "y": -232.197662,
+        "z": 707.9531
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 0.1767931,
+        "y": 0.1767931,
+        "z": 0.1767931
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "AmalgamatedBone",
+      "id": "8ca48566-0c69-4207-8a16-c1d9cc21793f",
+      "position": {
+        "x": -1239.622,
+        "y": -231.110611,
+        "z": 707.934143
+      },
+      "rotation": {
+        "x": 0.04613219,
+        "y": 0.0,
+        "z": 0.006110287,
+        "w": 0.9989167
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "FleshPlant1",
+      "id": "2d2dfddc-f6a7-4421-a0fb-12066754bb5b",
+      "position": {
+        "x": -1254.69128,
+        "y": -241.523849,
+        "z": 741.8209
+      },
+      "rotation": {
+        "x": 0.06146179,
+        "y": 0.0,
+        "z": -0.0425917245,
+        "w": 0.9972003
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "FleshPlant1",
+      "id": "00e8a5ba-c2e8-4a8e-abe4-4471f23710dd",
+      "position": {
+        "x": -1215.14783,
+        "y": -239.3964,
+        "z": 733.4658
+      },
+      "rotation": {
+        "x": 0.006635555,
+        "y": 0.9702028,
+        "z": -0.04651668,
+        "w": 0.2376946
+      },
+      "scale": {
+        "x": 1.13136113,
+        "y": 1.13136148,
+        "z": 1.13136125
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "GorePile1",
+      "id": "bf53b9b5-89c0-4cce-b787-be7f7ff361d6",
+      "position": {
+        "x": -1228.878,
+        "y": -240.929184,
+        "z": 736.1213
+      },
+      "rotation": {
+        "x": 0.100878671,
+        "y": 0.0,
+        "z": 0.0308048259,
+        "w": 0.9944217
+      },
+      "scale": {
+        "x": 8.125652,
+        "y": 8.125653,
+        "z": 8.125653
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "GorePile2",
+      "id": "9f8f569a-cb16-4d0d-b9f8-689f91f9c66e",
+      "position": {
+        "x": -1245.59473,
+        "y": -242.143616,
+        "z": 738.8084
+      },
+      "rotation": {
+        "x": 0.03939828,
+        "y": 0.0,
+        "z": -0.0490749627,
+        "w": 0.9980178
+      },
+      "scale": {
+        "x": 4.079851,
+        "y": 4.275277,
+        "z": 4.079851
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedGhostSkeleton4",
+      "id": "7d910984-ff6f-4b59-925d-efcc77acd39e",
+      "position": {
+        "x": -1243.2771,
+        "y": -225.54982,
+        "z": 722.293945
+      },
+      "rotation": {
+        "x": 0.0984733,
+        "y": 0.145039842,
+        "z": -0.0145087959,
+        "w": 0.9844064
+      },
+      "scale": {
+        "x": 0.735178351,
+        "y": 0.735178351,
+        "z": 0.735178351
+      },
+      "cellLevel": 3,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight1High",
+      "id": "7024b488-bd5b-43f3-af04-8dbd734d779c",
+      "position": {
+        "x": -1239.71167,
+        "y": -226.993271,
+        "z": 733.816345
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedSeaTreaderSkeleton_leg_l",
+      "id": "aba013fe-95d1-406a-867f-a6b532c20e5b",
+      "position": {
+        "x": -1235.92139,
+        "y": -239.373718,
+        "z": 740.6593
+      },
+      "rotation": {
+        "x": 0.895840049,
+        "y": -0.0246042088,
+        "z": -0.02588289,
+        "w": 0.4429396
+      },
+      "scale": {
+        "x": 100.000008,
+        "y": 99.99998,
+        "z": 99.99999
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedSeaTreaderSkeleton_leg_l",
+      "id": "aaddb978-08c8-46d5-90fb-692c294eb85a",
+      "position": {
+        "x": -1237.95923,
+        "y": -239.618774,
+        "z": 741.2087
+      },
+      "rotation": {
+        "x": 0.486300081,
+        "y": -0.7417196,
+        "z": 0.3090258,
+        "w": 0.343318284
+      },
+      "scale": {
+        "x": 100.000023,
+        "y": 99.9999847,
+        "z": 99.99999
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedSeaTreaderSkeleton_leg_l",
+      "id": "94a1a2a0-1fcd-4dcf-8268-16ca1b4bbfec",
+      "position": {
+        "x": -1239.81506,
+        "y": -239.98912,
+        "z": 742.165466
+      },
+      "rotation": {
+        "x": 0.8790924,
+        "y": 0.117610872,
+        "z": -0.175864592,
+        "w": 0.4271253
+      },
+      "scale": {
+        "x": 100.000023,
+        "y": 99.99998,
+        "z": 99.99999
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedSeaTreaderSkeleton_leg_l",
+      "id": "e092f2d1-828d-4526-bc7a-44428385d742",
+      "position": {
+        "x": -1242.35083,
+        "y": -240.655212,
+        "z": 743.9351
+      },
+      "rotation": {
+        "x": 0.6134177,
+        "y": -0.6405892,
+        "z": 0.241229117,
+        "w": 0.393919915
+      },
+      "scale": {
+        "x": 100.000023,
+        "y": 99.99998,
+        "z": 99.99999
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedSeaTreaderSkeleton_leg_l",
+      "id": "ae83c612-34cb-4e5e-81d9-1a24b47d55a8",
+      "position": {
+        "x": -1245.93091,
+        "y": -240.655212,
+        "z": 745.364868
+      },
+      "rotation": {
+        "x": 0.04791849,
+        "y": 0.8856294,
+        "z": -0.452379048,
+        "w": -0.09336784
+      },
+      "scale": {
+        "x": 100.000023,
+        "y": 99.99998,
+        "z": 99.99999
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedSeaTreaderSkeleton_leg_l",
+      "id": "a5d28af0-6bcd-4f79-ba2c-854ed53dd774",
+      "position": {
+        "x": -1249.16089,
+        "y": -240.655212,
+        "z": 746.348
+      },
+      "rotation": {
+        "x": 0.894671,
+        "y": 0.06115161,
+        "z": -0.0557267144,
+        "w": 0.438997537
+      },
+      "scale": {
+        "x": 100.000023,
+        "y": 99.99998,
+        "z": 99.99999
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedSeaTreaderSkeleton_leg_l",
+      "id": "4df1b6ec-a6b7-4d74-8fc0-93e2b93c0c20",
+      "position": {
+        "x": -1222.83484,
+        "y": -237.461792,
+        "z": 735.5586
+      },
+      "rotation": {
+        "x": 0.06435411,
+        "y": -0.8924344,
+        "z": 0.438605547,
+        "w": 0.0839322
+      },
+      "scale": {
+        "x": 100.000038,
+        "y": 100.0,
+        "z": 99.99999
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedSeaTreaderSkeleton_leg_l",
+      "id": "7b7a570c-ce28-43de-9061-b6528c47db12",
+      "position": {
+        "x": -1221.15259,
+        "y": -237.666687,
+        "z": 735.5586
+      },
+      "rotation": {
+        "x": 0.5177294,
+        "y": 0.724529564,
+        "z": -0.41740787,
+        "w": 0.181063414
+      },
+      "scale": {
+        "x": 100.000053,
+        "y": 100.000015,
+        "z": 99.99999
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedSeaTreaderSkeleton_leg_l",
+      "id": "37a248fe-2b4d-4d5f-b57f-1ca7f4ab9dc9",
+      "position": {
+        "x": -1219.14221,
+        "y": -237.666687,
+        "z": 735.252869
+      },
+      "rotation": {
+        "x": 0.895904,
+        "y": -0.0257509276,
+        "z": -0.0235634353,
+        "w": 0.442874432
+      },
+      "scale": {
+        "x": 100.000046,
+        "y": 100.000015,
+        "z": 100.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedSeaTreaderSkeleton_leg_l",
+      "id": "b90373e8-2ffa-4767-8446-8b6cf9623c8c",
+      "position": {
+        "x": -1211.55176,
+        "y": -238.8986,
+        "z": 727.2189
+      },
+      "rotation": {
+        "x": 0.664321542,
+        "y": 0.268998623,
+        "z": -0.6015614,
+        "w": 0.352761358
+      },
+      "scale": {
+        "x": 100.000061,
+        "y": 100.000038,
+        "z": 100.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedSeaTreaderSkeleton_leg_l",
+      "id": "b95da9cf-b130-451a-95f8-48809460ce2c",
+      "position": {
+        "x": -1211.87927,
+        "y": -238.8986,
+        "z": 724.8522
+      },
+      "rotation": {
+        "x": -0.209899515,
+        "y": 0.615869939,
+        "z": -0.429929376,
+        "w": -0.625945032
+      },
+      "scale": {
+        "x": 100.000076,
+        "y": 100.000038,
+        "z": 100.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedSeaTreaderSkeleton_leg_l",
+      "id": "c5b6d0d9-c464-427c-866b-f6fcf2d7bcc2",
+      "position": {
+        "x": -1212.65063,
+        "y": -238.8986,
+        "z": 723.178467
+      },
+      "rotation": {
+        "x": 0.5673625,
+        "y": 0.318517566,
+        "z": -0.693757236,
+        "w": 0.30878377
+      },
+      "scale": {
+        "x": 100.000076,
+        "y": 100.000053,
+        "z": 100.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedSeaTreaderSkeleton_leg_l",
+      "id": "e731f5a5-bf70-4195-9037-41e5a0fc5506",
+      "position": {
+        "x": -1213.40076,
+        "y": -238.8986,
+        "z": 721.6841
+      },
+      "rotation": {
+        "x": 0.6325999,
+        "y": 0.003174213,
+        "z": -0.458797842,
+        "w": 0.6239486
+      },
+      "scale": {
+        "x": 100.000076,
+        "y": 100.000061,
+        "z": 100.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedSeaTreaderSkeleton_leg_l",
+      "id": "36b3600d-d93f-4b98-94a3-7ab4ef4251f3",
+      "position": {
+        "x": -1213.09143,
+        "y": -237.595856,
+        "z": 719.0606
+      },
+      "rotation": {
+        "x": 0.6310897,
+        "y": -0.0438002944,
+        "z": -0.4112082,
+        "w": 0.6562889
+      },
+      "scale": {
+        "x": 100.000076,
+        "y": 100.000061,
+        "z": 100.000008
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedSeaTreaderSkeleton_leg_l",
+      "id": "2f87640e-9884-4fae-b08d-533046d48f13",
+      "position": {
+        "x": -1213.89587,
+        "y": -237.595856,
+        "z": 716.9022
+      },
+      "rotation": {
+        "x": -0.2189243,
+        "y": 0.535631657,
+        "z": -0.4660709,
+        "w": -0.669289768
+      },
+      "scale": {
+        "x": 100.000076,
+        "y": 100.000061,
+        "z": 100.000015
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedSeaTreaderSkeleton_leg_l",
+      "id": "82381899-af21-4412-998b-5b5546ee16a8",
+      "position": {
+        "x": -1213.89587,
+        "y": -239.0704,
+        "z": 714.752563
+      },
+      "rotation": {
+        "x": 0.567885935,
+        "y": 0.111061618,
+        "z": -0.566372633,
+        "w": 0.586850047
+      },
+      "scale": {
+        "x": 100.000084,
+        "y": 100.000076,
+        "z": 100.000023
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedSeaTreaderSkeleton_leg_l",
+      "id": "9685be92-b4d9-4a8e-b2aa-f5975f21dc33",
+      "position": {
+        "x": -1213.89587,
+        "y": -239.348984,
+        "z": 712.3144
+      },
+      "rotation": {
+        "x": 0.367366344,
+        "y": 0.5358238,
+        "z": -0.759070158,
+        "w": 0.0418016
+      },
+      "scale": {
+        "x": 100.000092,
+        "y": 100.000084,
+        "z": 100.000023
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedSeaTreaderSkeleton_leg_l",
+      "id": "4e84e6b4-f67a-44a4-b29e-783cd8a45012",
+      "position": {
+        "x": -1215.93823,
+        "y": -239.7424,
+        "z": 709.1164
+      },
+      "rotation": {
+        "x": 0.474722266,
+        "y": 0.443513185,
+        "z": -0.731987834,
+        "w": 0.205252916
+      },
+      "scale": {
+        "x": 100.0001,
+        "y": 100.000084,
+        "z": 100.000038
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "AlterraBomb",
+      "id": "514e0cc5-5ecc-4bf4-adb5-6a42d60d7014",
+      "position": {
+        "x": -1222.29614,
+        "y": -238.368515,
+        "z": 726.253235
+      },
+      "rotation": {
+        "x": 0.04418153,
+        "y": 0.0,
+        "z": -0.025479842,
+        "w": 0.9986986
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight1Low",
+      "id": "dc5ae0fa-eecc-4f22-bc13-024211026f41",
+      "position": {
+        "x": -1267.85742,
+        "y": -233.012192,
+        "z": 706.8191
+      },
+      "rotation": {
+        "x": 0.638323545,
+        "y": 0.0,
+        "z": -0.304209024,
+        "w": 0.707106769
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "AntiPossessionModule",
+      "id": "436f5823-7a3d-4580-a04a-58457b4f3913",
+      "position": {
+        "x": -1253.5,
+        "y": -224.54,
+        "z": 710.23
+      },
+      "rotation": {
+        "x": -0.0200391151,
+        "y": -0.0200391151,
+        "z": -0.6813299,
+        "w": 0.7314277
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "a36047b0-1533-4718-8879-d6ba9229c978",
+      "id": "0a98af36-e7b0-4c74-9df7-8f10fd8da6bf",
+      "position": {
+        "x": -1248.25623,
+        "y": -225.5521,
+        "z": 704.389954
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.656257749,
+        "z": 0.0,
+        "w": 0.7545368
+      },
+      "scale": {
+        "x": 0.5165014,
+        "y": 0.5165014,
+        "z": 0.5165014
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "04a07ec0-e3f4-4285-a087-688215fdb142",
+      "id": "cc110f97-2ce4-485e-9b38-d0ed140a5290",
+      "position": {
+        "x": -1253.51917,
+        "y": -225.5521,
+        "z": 710.514465
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.183789343,
+        "z": 0.0,
+        "w": 0.9829657
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "PlagueResource",
+      "id": "7391f15b-6bff-45de-81f1-fd88aa29676a",
+      "position": {
+        "x": -1254.37634,
+        "y": -224.64444,
+        "z": 710.6897
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.23452273,
+        "z": 0.0,
+        "w": 0.9721106
+      },
+      "scale": {
+        "x": 0.464460075,
+        "y": 0.464460075,
+        "z": 0.464460075
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueSample",
+      "id": "74317328-6065-4d6e-b525-66741e16eab1",
+      "position": {
+        "x": -1253.0166,
+        "y": -224.4433,
+        "z": 710.3924
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_deskmonitor5",
+      "id": "b565b188-d00d-4b3a-95ce-356158e11b5d",
+      "position": {
+        "x": -1253.26514,
+        "y": -224.6914,
+        "z": 710.833252
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.816999555,
+        "z": 0.0,
+        "w": 0.5766384
+      },
+      "scale": {
+        "x": 0.534545,
+        "y": 0.534545,
+        "z": 0.534545
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_keyboard",
+      "id": "094ba2ef-db54-410e-8b2c-91e08a13204b",
+      "position": {
+        "x": -1253.76306,
+        "y": -224.64444,
+        "z": 710.5725
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.9806959,
+        "z": 0.0,
+        "w": 0.195539266
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight1Low",
+      "id": "b00c5d49-027d-48ba-8ed8-b30c888ac586",
+      "position": {
+        "x": -1254.56921,
+        "y": -224.132629,
+        "z": 709.7988
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "cc647576-ba92-4ec8-99eb-9be676369838",
+      "id": "acd0577e-c820-4683-8cdb-44f593fc02fb",
+      "position": {
+        "x": -1253.98755,
+        "y": -223.7592,
+        "z": 709.422058
+      },
+      "rotation": {
+        "x": 0.304209054,
+        "y": 0.0,
+        "z": 0.6383235,
+        "w": 0.7071068
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight1Medium",
+      "id": "b4caa4b7-0409-44f2-b7ac-e381608d3e85",
+      "position": {
+        "x": -1250.72644,
+        "y": -224.016815,
+        "z": 706.727
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedSeaTreaderSkeleton_head",
+      "id": "b6cb597f-c657-431a-8558-9e57c7ccce14",
+      "position": {
+        "x": -1263.38123,
+        "y": -223.889557,
+        "z": 687.4429
+      },
+      "rotation": {
+        "x": -0.8539593,
+        "y": 0.129461974,
+        "z": 0.236001208,
+        "w": 0.445305
+      },
+      "scale": {
+        "x": 71.16815,
+        "y": 71.1681442,
+        "z": 71.1681442
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight1Low",
+      "id": "c609fe95-2a8d-454b-9b02-d47dab2893e9",
+      "position": {
+        "x": -1262.34436,
+        "y": -223.648422,
+        "z": 690.629944
+      },
+      "rotation": {
+        "x": 0.304209083,
+        "y": 0.0,
+        "z": 0.6383235,
+        "w": 0.707106769
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "OrgansProp3",
+      "id": "bac0448f-569f-4ea5-b0ba-4fa614617ee5",
+      "position": {
+        "x": -1263.04077,
+        "y": -225.5521,
+        "z": 688.2694
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 0.346568763,
+        "y": 0.346568763,
+        "z": 0.346568763
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "OrgansProp3",
+      "id": "5fb14f6e-2038-445a-b4a3-0d84d91b57f8",
+      "position": {
+        "x": -1262.57178,
+        "y": -225.5521,
+        "z": 688.9575
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 0.225846052,
+        "y": 0.225846052,
+        "z": 0.225846052
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_oxygentankyellow",
+      "id": "5a51e657-c1ac-469e-9844-ca3771f3be7b",
+      "position": {
+        "x": -1253.54785,
+        "y": -225.5521,
+        "z": 690.3458
+      },
+      "rotation": {
+        "x": -0.667134464,
+        "y": 0.206212342,
+        "z": 0.20017083,
+        "w": 0.687269747
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedBrainCoral",
+      "id": "d59a3510-7cfb-403e-b22d-d63d068badf9",
+      "position": {
+        "x": -1249.1084,
+        "y": -232.716934,
+        "z": 717.15094
+      },
+      "rotation": {
+        "x": -0.7071068,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "scale": {
+        "x": 0.7878141,
+        "y": 0.7878141,
+        "z": 0.7878141
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedBrainCoral",
+      "id": "fe3f13dc-8951-4e1b-84c0-7a488096fee7",
+      "position": {
+        "x": -1261.00977,
+        "y": -242.032349,
+        "z": 737.5587
+      },
+      "rotation": {
+        "x": -0.451521754,
+        "y": -0.485704541,
+        "z": -0.3253469,
+        "w": 0.674068749
+      },
+      "scale": {
+        "x": 1.80000007,
+        "y": 1.8,
+        "z": 1.80000007
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedBrainCoral",
+      "id": "fb2e776a-7ea0-4cb4-a322-6cc8820c7f29",
+      "position": {
+        "x": -1233.70349,
+        "y": -236.133545,
+        "z": 694.2437
+      },
+      "rotation": {
+        "x": -0.7071068,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "scale": {
+        "x": 0.7280152,
+        "y": 0.7280152,
+        "z": 0.7280152
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedBrainCoral",
+      "id": "cf594679-11f6-4d14-9ca8-bdbdd3ec22f3",
+      "position": {
+        "x": -1248.118,
+        "y": -232.610046,
+        "z": 715.904846
+      },
+      "rotation": {
+        "x": -0.6211724,
+        "y": 0.337853253,
+        "z": 0.337853342,
+        "w": 0.6211725
+      },
+      "scale": {
+        "x": 0.6295452,
+        "y": 0.6295452,
+        "z": 0.6295452
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "bdece68a-b3fd-4d3c-84c4-44a870d3c85d",
+      "position": {
+        "x": -1248.10767,
+        "y": -234.812042,
+        "z": 719.4643
+      },
+      "rotation": {
+        "x": -0.4777917,
+        "y": -0.2539898,
+        "z": -0.5332626,
+        "w": 0.6502579
+      },
+      "scale": {
+        "x": 0.926316857,
+        "y": 0.926317,
+        "z": 0.9263168
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "010af924-09be-42b0-856a-b4be680ab0c3",
+      "position": {
+        "x": -1245.53418,
+        "y": -232.601486,
+        "z": 717.9066
+      },
+      "rotation": {
+        "x": 0.818347335,
+        "y": -0.0157479681,
+        "z": -0.57406944,
+        "w": -0.0224490371
+      },
+      "scale": {
+        "x": 0.6921086,
+        "y": 0.692108631,
+        "z": 0.692108631
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "SuckerGeneric",
+      "id": "1ddd2999-c285-48c6-b9c9-566a91be54ac",
+      "position": {
+        "x": -1245.16321,
+        "y": -232.60524,
+        "z": 718.4368
+      },
+      "rotation": {
+        "x": 0.9992227,
+        "y": -0.0007769165,
+        "z": -0.02832129,
+        "w": -0.0274108388
+      },
+      "scale": {
+        "x": 0.692108631,
+        "y": 0.6921087,
+        "z": 0.692108631
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "RPWreck_sets/story/wreckprops/wreckprefabs/pf_paper_pile_03",
+      "id": "f24ec6a6-e64e-4c05-b58b-e3a19b4b6561",
+      "position": {
+        "x": -1242.80652,
+        "y": -232.532379,
+        "z": 720.189148
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.415017515,
+        "z": 0.0,
+        "w": 0.9098134
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "InfectedBrainCoral",
+      "id": "ba0ca984-6ad0-4f11-8614-ea6387727fa1",
+      "position": {
+        "x": -1250.85449,
+        "y": -238.1259,
+        "z": 713.6559
+      },
+      "rotation": {
+        "x": -0.5656029,
+        "y": -0.403771669,
+        "z": -0.370615751,
+        "w": 0.6162027
+      },
+      "scale": {
+        "x": 1.79999983,
+        "y": 1.80000019,
+        "z": 1.8
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "Stabby",
+      "id": "5bca2c21-e267-4f7a-a8be-6639fb4254e5",
+      "position": {
+        "x": -1239.72974,
+        "y": -223.0741,
+        "z": 709.2614
+      },
+      "rotation": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 0.628335238,
+        "y": 0.628335238,
+        "z": 0.628335238
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "Stabby",
+      "id": "2818c2e2-4126-4273-9a37-e58d42a9a001",
+      "position": {
+        "x": -1255.1698,
+        "y": -234.04097,
+        "z": 743.596741
+      },
+      "rotation": {
+        "x": -0.3397366,
+        "y": 0.0,
+        "z": -0.536661565,
+        "w": 0.772381663
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "Stabby",
+      "id": "f2243384-99ee-440a-a831-9884ea9456a6",
+      "position": {
+        "x": -1252.83557,
+        "y": -232.8809,
+        "z": 741.7364
+      },
+      "rotation": {
+        "x": 0.349634737,
+        "y": 0.0,
+        "z": 0.5675589,
+        "w": 0.745407641
+      },
+      "scale": {
+        "x": 0.8708712,
+        "y": 0.8708712,
+        "z": 0.8708712
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "Stabby",
+      "id": "11e51777-17a1-4eb1-90d9-ea2e56363d69",
+      "position": {
+        "x": -1253.48645,
+        "y": -232.755585,
+        "z": 744.5214
+      },
+      "rotation": {
+        "x": -0.08138346,
+        "y": 0.0,
+        "z": -0.0006801372,
+        "w": 0.996682644
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "Stabby",
+      "id": "458f75c3-2933-4d0b-aec4-b04d78d7e4bf",
+      "position": {
+        "x": -1213.40015,
+        "y": -231.428177,
+        "z": 732.474548
+      },
+      "rotation": {
+        "x": 0.058500573,
+        "y": 0.0,
+        "z": 0.613669753,
+        "w": 0.7873926
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "Stabby",
+      "id": "d0fb52c8-7a4b-4dcf-ad16-122a49f9da64",
+      "position": {
+        "x": -1215.907,
+        "y": -230.73996,
+        "z": 731.588867
+      },
+      "rotation": {
+        "x": 0.392597377,
+        "y": 0.0,
+        "z": -0.476041049,
+        "w": 0.786925852
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "Stabby",
+      "id": "d2e56bd0-ba1d-4d4a-bc59-7bc12f86ba72",
+      "position": {
+        "x": -1215.1687,
+        "y": -233.016708,
+        "z": 733.8238
+      },
+      "rotation": {
+        "x": -0.6385044,
+        "y": 0.0,
+        "z": -0.240991786,
+        "w": 0.7309139
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "RedPlagueLight1LowBright",
+      "id": "ac6194ea-a1d0-41af-a5ca-f4acd24b2532",
+      "position": {
+        "x": -1245.76184,
+        "y": -231.646851,
+        "z": 718.2485
+      },
+      "rotation": {
+        "x": 0.304208964,
+        "y": 0.0,
+        "z": 0.6383236,
+        "w": 0.707106769
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "76470f15-8918-4194-8191-4a40f1f3e32c",
+      "id": "db52b7a9-6619-479f-9e8d-b4b1a501c556",
+      "position": {
+        "x": -1247.15247,
+        "y": -232.456314,
+        "z": 718.2234
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.370635957,
+        "z": 0.0,
+        "w": 0.928778231
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "76470f15-8918-4194-8191-4a40f1f3e32c",
+      "id": "049ee34e-6e92-4f35-8a42-35d795053265",
+      "position": {
+        "x": -1247.35046,
+        "y": -232.456314,
+        "z": 718.7252
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.8847033,
+        "z": 0.0,
+        "w": 0.4661547
+      },
+      "scale": {
+        "x": 1.10450387,
+        "y": 1.10450387,
+        "z": 1.10450387
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "76470f15-8918-4194-8191-4a40f1f3e32c",
+      "id": "bbe29c7d-38a1-43dc-96a5-4a22fa8912a8",
+      "position": {
+        "x": -1246.87415,
+        "y": -232.456314,
+        "z": 718.8141
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.0259707291,
+        "z": 0.0,
+        "w": 0.999662757
+      },
+      "scale": {
+        "x": 0.81699,
+        "y": 0.81699,
+        "z": 0.81699
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "76470f15-8918-4194-8191-4a40f1f3e32c",
+      "id": "de287df4-6992-47fa-9811-287f7b85a9f9",
+      "position": {
+        "x": -1243.19983,
+        "y": -234.535721,
+        "z": 717.881348
+      },
+      "rotation": {
+        "x": -0.0557094961,
+        "y": 0.0,
+        "z": 0.704908848,
+        "w": 0.7071068
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "76470f15-8918-4194-8191-4a40f1f3e32c",
+      "id": "8e2078db-19db-4bd6-9a3a-c6af011317b6",
+      "position": {
+        "x": -1243.23694,
+        "y": -234.210434,
+        "z": 718.3517
+      },
+      "rotation": {
+        "x": 0.2969034,
+        "y": -0.346541137,
+        "z": 0.64175415,
+        "w": 0.6163678
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "76470f15-8918-4194-8191-4a40f1f3e32c",
+      "id": "e6753c79-8538-4a27-9236-99cea523b488",
+      "position": {
+        "x": -1247.08618,
+        "y": -235.859421,
+        "z": 718.1165
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "76470f15-8918-4194-8191-4a40f1f3e32c",
+      "id": "459396f9-0a86-4132-957e-005d64e86606",
+      "position": {
+        "x": -1234.922,
+        "y": -234.48288,
+        "z": 715.1525
+      },
+      "rotation": {
+        "x": 0.5832956,
+        "y": -0.245210335,
+        "z": 0.399707884,
+        "w": 0.6632284
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "76470f15-8918-4194-8191-4a40f1f3e32c",
+      "id": "3f7006e6-7606-419e-8b35-f73ccefdf8f8",
+      "position": {
+        "x": -1234.74683,
+        "y": -234.199951,
+        "z": 715.442749
+      },
+      "rotation": {
+        "x": 0.203446448,
+        "y": 0.225152209,
+        "z": 0.677207232,
+        "w": 0.6703032
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "76470f15-8918-4194-8191-4a40f1f3e32c",
+      "id": "8a079775-5ebc-4505-aaff-36e84b14294a",
+      "position": {
+        "x": -1235.08875,
+        "y": -234.147156,
+        "z": 714.917053
+      },
+      "rotation": {
+        "x": 0.5503851,
+        "y": -0.158136725,
+        "z": 0.4230249,
+        "w": 0.7022244
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "GorePile1",
+      "id": "40730387-26b8-4305-ac70-6d2b6e81c9a8",
+      "position": {
+        "x": -1245.68591,
+        "y": -229.715073,
+        "z": 718.2987
+      },
+      "rotation": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 1.43100834,
+        "y": 1.15178251,
+        "z": 1.54052043
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "DormantNeuralMatter",
+      "id": "efefb638-558d-42f7-9274-034a4438ca50",
+      "position": {
+        "x": -1262.24512,
+        "y": -231.219543,
+        "z": 708.679932
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.5783433,
+        "z": 0.0,
+        "w": 0.8157935
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "WestLog1PDA",
+      "id": "e4f889f7-ec1a-4bba-b045-e8046f3eada0",
+      "position": {
+        "x": -1262.32666,
+        "y": -240.598236,
+        "z": 725.720337
+      },
+      "rotation": {
+        "x": 0.03246196,
+        "y": -0.00233691139,
+        "z": -0.007686687,
+        "w": 0.9994407
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "WestLog4PDA",
+      "id": "d4a9ee99-f816-4be4-978d-12bd094861bb",
+      "position": {
+        "x": -1253.71753,
+        "y": -225.036713,
+        "z": 700.702454
+      },
+      "rotation": {
+        "x": 0.0479131266,
+        "y": 0.0,
+        "z": 0.0500257947,
+        "w": 0.997598
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "WestLog2PDA",
+      "id": "79db3555-76a5-4168-b509-9bbe6b59e2a5",
+      "position": {
+        "x": -1246.33789,
+        "y": -231.63768,
+        "z": 714.813
+      },
+      "rotation": {
+        "x": -0.00498139672,
+        "y": -0.271655023,
+        "z": -0.0270091221,
+        "w": 0.962002754
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "WestLog3PDA",
+      "id": "c85515bb-8369-411f-b064-ebe4ddfab70e",
+      "position": {
+        "x": -1231.33813,
+        "y": -235.516968,
+        "z": 697.6205
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "InvertedSpadefish",
+      "id": "9b7e466e-4d09-440f-811b-48756f8be4d0",
+      "position": {
+        "x": -1271.67236,
+        "y": -228.040024,
+        "z": 710.2734
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "InvertedSpadefish",
+      "id": "1df6a16a-5b15-45bf-ae3f-3f00dd64fdc4",
+      "position": {
+        "x": -1229.63184,
+        "y": -233.97879,
+        "z": 695.0928
+      },
+      "rotation": {
+        "x": -0.0170986354,
+        "y": 0.0,
+        "z": -0.0273578167,
+        "w": 0.9994795
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "MutantBoomerang",
+      "id": "ef9b2041-81f9-4b31-bb64-b88736e6f197",
+      "position": {
+        "x": -1227.31921,
+        "y": -234.560913,
+        "z": 695.7993
+      },
+      "rotation": {
+        "x": -0.229100078,
+        "y": 0.0,
+        "z": -0.08361317,
+        "w": 0.9698052
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "MutantBoomerang",
+      "id": "c5b7e547-291b-4e7b-86df-4774d7f1d68f",
+      "position": {
+        "x": -1222.46021,
+        "y": -234.560913,
+        "z": 702.65564
+      },
+      "rotation": {
+        "x": -0.229100078,
+        "y": 0.0,
+        "z": -0.08361317,
+        "w": 0.9698052
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "MutantBoomerang",
+      "id": "dc17e2ef-63d5-4802-b5f2-e6a73529e20e",
+      "position": {
+        "x": -1245.98328,
+        "y": -234.697052,
+        "z": 701.994934
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.352109164,
+        "z": 0.0,
+        "w": 0.935959
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "InvertedSpadefish",
+      "id": "176963af-5ccc-4598-b21d-ce3ce3da9234",
+      "position": {
+        "x": -1246.21851,
+        "y": -233.595551,
+        "z": 718.353638
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "SuitCharge",
+      "id": "5497e29f-da2f-441a-bb4e-8fd7d220d466",
+      "position": {
+        "x": -1251.40857,
+        "y": -225.198654,
+        "z": 714.444
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "SuitCharge",
+      "id": "254fd358-5827-44ec-9352-e7b8cb7a7443",
+      "position": {
+        "x": -1265.04492,
+        "y": -231.0895,
+        "z": 731.3383
+      },
+      "rotation": {
+        "x": -0.0437782481,
+        "y": -0.04497326,
+        "z": 0.696147442,
+        "w": 0.7151501
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "SuitCharge",
+      "id": "1991cf98-4800-4f61-b09d-46941ae152a8",
+      "position": {
+        "x": -1244.56909,
+        "y": -243.331512,
+        "z": 748.047546
+      },
+      "rotation": {
+        "x": 0.0651837,
+        "y": -0.06889475,
+        "z": -0.797223449,
+        "w": 0.5961874
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "FuckYou",
+      "id": "2da23648-8494-4fc6-ae31-5e4a5695141f",
+      "position": {
+        "x": -1232.11975,
+        "y": -236.041,
+        "z": 689.811
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 0.4027392,
+        "y": 0.2171444,
+        "z": 0.354690343
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "CrumpledMazieDrawing",
+      "id": "75032a52-4087-49bc-b01c-162c0b83da4c",
+      "position": {
+        "x": -1272.53369,
+        "y": -228.741272,
+        "z": 707.0859
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.6819368,
+        "z": 0.0,
+        "w": 0.7314111
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "MimicPeeper",
+      "id": "1b2d126b-ffb4-49f2-842d-ef8287b33afc",
+      "position": {
+        "x": -1238.4624,
+        "y": -234.4949,
+        "z": 699.466064
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "EyeyeCaptain",
+      "id": "dd59a470-b336-4982-bc48-ca6124f51c1c",
+      "position": {
+        "x": -1249.2196,
+        "y": -234.21701,
+        "z": 697.5335
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "Stabby",
+      "id": "3ecc7ea6-d983-4a0b-b820-003c93e18c04",
+      "position": {
+        "x": -1241.63733,
+        "y": -230.490921,
+        "z": 719.945435
+      },
+      "rotation": {
+        "x": -0.236254767,
+        "y": 0.0,
+        "z": 0.6664711,
+        "w": 0.707106769
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "545c54a8-b23e-41bc-9d7c-af0b729e502f",
+      "id": "1ecf444a-899f-4cf0-aca8-f9615001acf2",
+      "position": {
+        "x": -1272.68359,
+        "y": -235.732086,
+        "z": 704.5451
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.5989548,
+        "w": 0.8007829
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "22b0ce08-61c9-4442-a83d-ba7fb99f26b0",
+      "id": "30dee34f-5014-4b8b-a8d0-4d3827098d84",
+      "position": {
+        "x": -1281.31714,
+        "y": -235.698654,
+        "z": 713.8724
+      },
+      "rotation": {
+        "x": 0.5402959,
+        "y": 0.330888361,
+        "z": -0.481630832,
+        "w": 0.6054957
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "30373750-1292-4034-9797-387cf576d150",
+      "id": "fb9e5b74-35ac-43f6-a07e-220b648220b2",
+      "position": {
+        "x": -1268.96289,
+        "y": -232.237747,
+        "z": 704.9406
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "af413920-4fe6-4447-9f62-4f04e605d6be",
+      "id": "642d6453-d1fe-49a6-a8a3-516bea43ad2b",
+      "position": {
+        "x": -1247.966,
+        "y": -241.287872,
+        "z": 670.544556
+      },
+      "rotation": {
+        "x": -0.03827138,
+        "y": 0.8517276,
+        "z": 0.0394122079,
+        "w": 0.521097064
+      },
+      "scale": {
+        "x": 2.1,
+        "y": 2.1,
+        "z": 2.1
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "af413920-4fe6-4447-9f62-4f04e605d6be",
+      "id": "e155f058-5fe4-4234-a706-3dc795773fb6",
+      "position": {
+        "x": -1259.54431,
+        "y": -240.779816,
+        "z": 671.6548
+      },
+      "rotation": {
+        "x": -0.008805913,
+        "y": 0.998115242,
+        "z": -0.0542054847,
+        "w": -0.0273909885
+      },
+      "scale": {
+        "x": 2.1,
+        "y": 2.09999967,
+        "z": 2.09999967
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "5cd34124-935f-4628-b694-a266bc2f5517",
+      "id": "f68a20c2-0eac-43cb-88e4-58686f4fd2d0",
+      "position": {
+        "x": -1251.20215,
+        "y": -240.970139,
+        "z": 682.37085
+      },
+      "rotation": {
+        "x": 0.05335436,
+        "y": 0.969895065,
+        "z": -0.0334948637,
+        "w": 0.235234156
+      },
+      "scale": {
+        "x": 1.374732,
+        "y": 1.37473178,
+        "z": 1.37473178
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "953d4aad-0e94-47e5-8909-9454011bd79b",
+      "id": "950478d3-58a1-4f89-a643-dfdf602076af",
+      "position": {
+        "x": -1276.95984,
+        "y": -241.60228,
+        "z": 679.4212
+      },
+      "rotation": {
+        "x": -0.225812241,
+        "y": 0.855601668,
+        "z": -0.0138462018,
+        "w": 0.465578049
+      },
+      "scale": {
+        "x": 1.23379385,
+        "y": 1.23379385,
+        "z": 1.23379374
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "953d4aad-0e94-47e5-8909-9454011bd79b",
+      "id": "85fc8e00-4765-43fe-907c-1426b1cdc129",
+      "position": {
+        "x": -1254.27869,
+        "y": -240.966156,
+        "z": 670.854431
+      },
+      "rotation": {
+        "x": 0.05136981,
+        "y": 0.9920013,
+        "z": -0.0152124576,
+        "w": 0.114294775
+      },
+      "scale": {
+        "x": 1.23379362,
+        "y": 1.23379385,
+        "z": 1.23379385
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "DormantNeuralMatter",
+      "id": "375eb2a8-76cf-482f-8db4-7df2e66d6a5a",
+      "position": {
+        "x": -1289.24963,
+        "y": -242.2808,
+        "z": 711.7
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.8212223,
+        "z": 0.0,
+        "w": 0.570608437
+      },
+      "scale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "cellLevel": 0,
+      "priority": 0
+    },
+    {
+      "classId": "OrgansProp3",
+      "id": "b3386b28-1791-4a2c-8929-4d39ad8351aa",
+      "position": {
+        "x": -1288.12341,
+        "y": -245.233566,
+        "z": 711.949646
+      },
+      "rotation": {
+        "x": -0.0678760856,
+        "y": 0.0,
+        "z": 0.230800524,
+        "w": 0.9706307
+      },
+      "scale": {
+        "x": 0.4202628,
+        "y": 0.420262843,
+        "z": 0.420262843
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "OrgansProp3",
+      "id": "f38a384d-a602-4e0d-8d55-3abe205ed9e0",
+      "position": {
+        "x": -1259.72644,
+        "y": -226.915421,
+        "z": 687.480042
+      },
+      "rotation": {
+        "x": 1.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 0.4202628,
+        "y": 0.4202628,
+        "z": 0.4202628
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "OrgansProp3",
+      "id": "94da7a19-3e92-46b5-b18c-6056bf4e71ac",
+      "position": {
+        "x": -1252.82263,
+        "y": -226.915421,
+        "z": 694.455139
+      },
+      "rotation": {
+        "x": 0.607778251,
+        "y": 0.0,
+        "z": 0.794106841,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 0.4202628,
+        "y": 0.4202628,
+        "z": 0.4202628
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "OrgansProp3",
+      "id": "123517e5-8320-4544-b441-6fcf969f55ba",
+      "position": {
+        "x": -1259.34253,
+        "y": -226.915421,
+        "z": 693.7798
+      },
+      "rotation": {
+        "x": 0.46137166,
+        "y": 0.0,
+        "z": 0.887207,
+        "w": 0.0
+      },
+      "scale": {
+        "x": 0.6401596,
+        "y": 0.6401596,
+        "z": 0.6401596
+      },
+      "cellLevel": 1,
+      "priority": 0
+    },
+    {
+      "classId": "5cd34124-935f-4628-b694-a266bc2f5517",
+      "id": "d31ae655-fe67-4338-8575-d7bacf632c55",
+      "position": {
+        "x": -1240.56653,
+        "y": -239.175644,
+        "z": 666.7349
+      },
+      "rotation": {
+        "x": -0.6708822,
+        "y": 0.3813931,
+        "z": -0.417033017,
+        "w": 0.480145663
+      },
+      "scale": {
+        "x": 2.06174135,
+        "y": 2.06174135,
+        "z": 2.06174135
+      },
+      "cellLevel": 2,
+      "priority": 0
+    },
+    {
+      "classId": "5cd34124-935f-4628-b694-a266bc2f5517",
+      "id": "1c9b7490-02fe-44c0-8d56-c9743b48187e",
+      "position": {
+        "x": -1232.38391,
+        "y": -237.702667,
+        "z": 667.2794
+      },
+      "rotation": {
+        "x": -0.27879557,
+        "y": 0.07656331,
+        "z": -0.559924364,
+        "w": 0.7764637
+      },
+      "scale": {
+        "x": 2.061741,
+        "y": 2.06174135,
+        "z": 2.061741
+      },
+      "cellLevel": 2,
+      "priority": 0
+    }
+  ],
+  "Metadata": {
+    "gridSnappingDistance": "1.0",
+    "gridRotationSnapping": "45.0",
+    "gridCenter": "{\"x\":0.0,\"y\":0.0,\"z\":0.0}",
+    "gridRotation": "{\"x\":0.0,\"y\":0.0,\"z\":0.0}"
+  }
+}
